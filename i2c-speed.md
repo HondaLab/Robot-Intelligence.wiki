@@ -11,7 +11,7 @@ i2c-1, i2c-2,ともに100kHzに戻した．throttle rateは200->150Hzに落ち�
   *100kHz=0x186a0
   *400kHz=0x61a80
 
-  # dtc -I dts -O dtb -o am335x-boneblack.dtb am335x-boneblack.dts
+    # dtc -I dts -O dtb -o am335x-boneblack.dtb am335x-boneblack.dts
 
 を実行して，再起動する．
 
