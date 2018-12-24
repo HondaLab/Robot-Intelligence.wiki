@@ -3,19 +3,16 @@
 ソケットはsend/recvのたびに新たにつくる必要はない。
 
 ここでは、class 内のコンストラクタでソケットを作る。
-class メソッドでsend/recvを行う。
+メソッドでsend/recvを行う。
 つまり、インスタンスを作ったときにいちどだけソケットオブジェクトが生成されて、
 以降はそのソケットに対してsend/recvを行う仕様とする。
 
 ソケット生成に関するオーバーヘッドが軽減されると予想されるが、実際はどうかな？
 
 
-{{ :5.ノート・note:python_note:sock4robot.py |}}
-{{ :5.ノート・note:python_note:udp_send.py |}}
-{{ :5.ノート・note:python_note:udp_recv.py |}}
 ##  UDP send 
 python2では、str()を送っていたが、**python3では** .encode('utf-8')でbyte型に変換してから送る。
-参考：https://python.civic-apps.com/python3-bytes-str-convert/
+[参考](https://python.civic-apps.com/python3-bytes-str-convert/)
 
 udp_send.py
 ```
