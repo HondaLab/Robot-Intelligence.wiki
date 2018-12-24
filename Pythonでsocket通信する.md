@@ -1,4 +1,4 @@
-====== Noblocking UDP socket通信 ======
+#  Noblocking UDP socket通信 
 下の例では、送受信のたびに、関数のなかでソケットインスタンスを作っていたが、
 ソケットはsend/recvのたびに新たにつくる必要はない。
 
@@ -13,7 +13,7 @@ class メソッドでsend/recvを行う。
 {{ :5.ノート・note:python_note:sock4robot.py |}}
 {{ :5.ノート・note:python_note:udp_send.py |}}
 {{ :5.ノート・note:python_note:udp_recv.py |}}
-==== UDP send ====
+##  UDP send 
 python2では、str()を送っていたが、**python3では** .encode('utf-8')でbyte型に変換してから送る。
 参考：https://python.civic-apps.com/python3-bytes-str-convert/
 
