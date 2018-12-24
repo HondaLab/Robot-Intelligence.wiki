@@ -18,6 +18,7 @@ python2では、str()を送っていたが、**python3では** .encode('utf-8')�
 参考：https://python.civic-apps.com/python3-bytes-str-convert/
 
 udp_send.py
+```
   import socket
   import random
   import time
@@ -37,6 +38,7 @@ udp_send.py
         udp_send(message,host,port)
         time.sleep(0.1)
         i=i+1
+```
 
 ==== UDP recv ====
   import socket
