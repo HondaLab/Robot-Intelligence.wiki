@@ -92,12 +92,7 @@ pythonでudp sendするプログラム例
 **アドレスには送り先ホストのアドレスを指定する**
 
 
-Cでudp recvプログラム例
-{{:fsfrb研究ログ2017:udp-recv1.c|}}
 **アドレスには自ホストのアドレスを指定する**
-
-
- --- //[[:webmaster_localhost|Yasushi Honda]] 2017/10/03 21:47//
 
 
 ##  Socket を利用してreplotループを止める 
@@ -230,5 +225,4 @@ socket_send.pyは無限ループ内でsendし続けているが，受け取り�
    *http://memo.saitodev.com/home/python_network_programing/#id3 (UDP)
    *http://gihyo.jp/admin/serial/01/net_prac_tech/0007 TCPとUDPの違い説明
 
-{{tag>python_note labo_note }}
 
