@@ -40,9 +40,10 @@ udp_send.py
         i=i+1
 ```
 
-==== UDP recv ====
+##  UDP recv 
+
   import socket
-  
+```  
   def udp_recv(HOST,PORT):
      udp = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
      udp.bind((HOST,PORT))
@@ -60,9 +61,9 @@ udp_send.py
      while time.time()-start<10 :
         print(i,udp_recv(host,port))
         i=i+1
+```
 
-
-==== python --> C UDP通信 ====
+##  python --> C UDP通信 
 基地Debianと飛行ロボットとの間のスロットル値とセンサーデータなどの通信には，PVMを利用していた．
 また，センサープログラム(srf02, pixy, など)が得たデータを，haute.c (飛行ロボット)に送信するのもPVMを通じて行っている．
 
@@ -99,12 +100,12 @@ Cでudp recvプログラム例
  --- //[[:webmaster_localhost|Yasushi Honda]] 2017/10/03 21:47//
 
 
-==== Socket を利用してreplotループを止める ====
+##  Socket を利用してreplotループを止める 
 ためには，下記の２つのpythonプログラムを同時に実行している状態で，
 一番下のstop_all_replot.pyを実行する．
 
 graph3_socket.py
-
+```
   # -*- coding: utf-8 -*-
   #!/usr/bin/python
   # graph3_socket.py
@@ -155,9 +156,10 @@ graph3_socket.py
      conn.close()
   
   s.close()
+```
 
 socket_send.py
-
+```
   # -*- coding: utf-8 -*-
   # 参考  http://blog.livedoor.jp/sce_info3-craft/archives/9297948.html
   # socket_send.py
@@ -176,11 +178,12 @@ socket_send.py
      s.close()
   
   s.close()
-
+```
 socket_send.pyはgraph3_socket.pyに'plot'という文字列を送り続ける．
 graph3_socket.pyは受け取った文字列'data'が'plot'であるかぎり，replotのループをつづける．
 このループを止めるためには，下記の stop_all_replot.pyを実行する．
 
+```
   # http://blog.livedoor.jp/sce_info3-craft/archives/9297948.html
   import socket
   import time
@@ -208,6 +211,7 @@ graph3_socket.pyは受け取った文字列'data'が'plot'であるかぎり，r
      s.close()
   except:
      s.close()
+```
 
 stop_all_replot.pyの中のtry: except:は受け取り側のプログラムが動いていなくて，connectに失敗した時，
 処理がそこで止まってしまうので，そうならないように必要である．
@@ -220,7 +224,7 @@ socket_send.pyは無限ループ内でsendし続けているが，受け取り�
 を示している．
 (2017 3/31)
 
-==== 参考 ====
+##  参考
 
    *http://blog.amedama.jp/entry/2017/03/29/080000 (Nonblocking)
    *http://memo.saitodev.com/home/python_network_programing/#id3 (UDP)
@@ -228,5 +232,3 @@ socket_send.pyは無限ループ内でsendし続けているが，受け取り�
 
 {{tag>python_note labo_note }}
 
-==== Python Note ====
-{{topic>python_note}}
