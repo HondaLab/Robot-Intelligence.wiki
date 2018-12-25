@@ -122,7 +122,7 @@ if __name__=='__main__':
       i=i+1
 ```
 
-===== recv example =====
+## recv example
 受信(recv)側の注意点は以下のふたつ
   * recvのrateはsendのrateよりも高い必要があるが、上げすぎるとCPUを100％消費する。
   * Noblocking recvするために except(BlockingIOError,  socket.error): を用いる
