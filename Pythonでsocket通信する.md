@@ -32,7 +32,8 @@ UDP_SendとUDP_Recvという、２つのクラスを、import用のコードに�
 
 socketオブジェクトの生成をインスタンス生成のときだけにすることで、send時のオーバーヘッド低減をすこしだけ期待した。
 
-<code python socket1a.py>
+socket1a.py
+```
 #!/usr/bin/python3
 # socket1a.py
 # CC BY-SA Yasushi Honda Since 2018 12/25
@@ -85,7 +86,7 @@ class UDP_Recv(): # Recieve list data from (addr,port)
       #print(a) 
       return a
 
-</code>
+```
 
 ## send example
 send側の例を示す。
@@ -99,7 +100,8 @@ dataは数値のリストを前提としている。
 send側の注意としては、rateを上げすぎないことである。
 i2cなどで、rateが自然に落ちる場合は問題ないが、recv側のrateを上回る危惧がある場合には、ループにtime.sleepを挟んで、rateを落とす。
 
-<code python send_example.py>
+send_example.py
+```
 import socket
 import random
 import time
@@ -118,15 +120,15 @@ if __name__=='__main__':
       udp.send(data)
       time.sleep(0.10)
       i=i+1
-</code>
+```
 
 ===== recv example =====
 受信(recv)側の注意点は以下のふたつ
   * recvのrateはsendのrateよりも高い必要があるが、上げすぎるとCPUを100％消費する。
   * Noblocking recvするために except(BlockingIOError,  socket.error): を用いる
 
-
-<code python recv_example.py>
+recv_example.py
+```
 # recv側のプログラム(Robot)はこの例のように
 # exceptでBlockingIOErrorを処理しなければならない。
 # recv側のloop rate が send側のloop rateよりも大きくなるようにtime.sleep
@@ -158,7 +160,7 @@ if __name__=='__main__':
          continue
       except OSError:
          break
-</code>
+```
 
 ## 注意点 
 ここに挙げた例では、send側、recv側双方がsocket1a.py をimportすることで、簡潔な記述でsockeをつかったNoblocking受信が可能になった。
