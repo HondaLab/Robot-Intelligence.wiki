@@ -7,13 +7,13 @@
 
 このような通信方式はポーリングの一種と考えることもできる。
 
-===== 利用方法 =====
+## 利用方法
 コードは以下の３つに分かれる。
   * UDP_Send / Recv クラス定義
   * send側
   * recv側
 
-==== リアルタイム性を損なわないためには、recv側のrateが常にsend側よりも速いこと ====
+### リアルタイム性を損なわないためには、recv側のrateが常にsend側よりも速いこと 
 である。 
 
 その逆の場合、sendされたデータがバッファに貯まるので、recv側では遅延したデータを受け取ることになる。
@@ -22,7 +22,7 @@
 何らかの理由で、recv側のrateが遅くなる場合には、send側にtime.sleepをいれて、rateを落とす必要がある。
 
 
-===== UDP_Send / Recv クラス =====
+## UDP_Send / Recv クラス 
 UDP_SendとUDP_Recvという、２つのクラスを、import用のコードにまとめた。
 このファイルを、send用のコードとrecv用のコード双方でimportして使う。
 
@@ -87,7 +87,7 @@ class UDP_Recv(): # Recieve list data from (addr,port)
 
 </code>
 
-===== send example =====
+## send example
 send側の例を示す。
 インスタンスudp をつくって、そこで相手のアドレスとポートを指定する。
 
@@ -95,7 +95,7 @@ sendメソッドに送るdataを引数として渡す。
 dataは数値のリストを前提としている。
 下記の例では、サイズが1のリスト（乱数）を送っている。
 
-==== sendのrateはrecvのrateを超えてはいけない ====
+### sendのrateはrecvのrateを超えてはいけない 
 send側の注意としては、rateを上げすぎないことである。
 i2cなどで、rateが自然に落ちる場合は問題ないが、recv側のrateを上回る危惧がある場合には、ループにtime.sleepを挟んで、rateを落とす。
 
@@ -160,7 +160,7 @@ if __name__=='__main__':
          break
 </code>
 
-===== 注意点 =====
+## 注意点 
 ここに挙げた例では、send側、recv側双方がsocket1a.py をimportすることで、簡潔な記述でsockeをつかったNoblocking受信が可能になった。
 送信側と、受信側の双方が同じディレクトリ内のプログラムにならば、socket1a.pyは当然共通であるが、ネットワークを介して送受信するばあい、双方に同じsocket1a.pyを置いておく必要がある。
 
