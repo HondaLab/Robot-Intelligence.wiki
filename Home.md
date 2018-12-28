@@ -18,3 +18,4 @@ Welcome to the making Robot Intelligence wiki!
 * [[Debian note]] 
 * [[Python note]]
 * [[Raspi note]]
+* [[LEGO robot note]]
