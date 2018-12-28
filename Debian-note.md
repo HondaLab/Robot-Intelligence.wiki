@@ -1,1 +1,1 @@
-* [[BBBでi2c speed]]
+* [[BBBのi2c speed]]
