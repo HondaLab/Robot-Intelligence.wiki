@@ -6,9 +6,11 @@ wpa_supplicantがインストールされていない場合、インストール
 ```
 暗号化されたpassphraseを生成して、ファイルに追加。既存のssid, passphraseがあったら、重複しないように その内容を整理。
 ```
+cd /etc/wpa_supplicant
 wpa_passphrase ESSID PASSPHRASE >> wpa_supplicant.conf
 ```
-wpa_supplicant.conf の内容例は下記のような感じ。
+ESSIDとPASSPHRASEは、接続しようとする無線LANに対応したものを用いる。
+wpa_supplicant.conf の内容例は下記のような感じになる。
 ```
 ctrl_interface=/var/run/wpa_supplicant
 ap_scan=1
@@ -18,6 +20,7 @@ network={
 	psk=abcdefg12345xxx----------------
 }
 ```
+pskは暗号化されている。
 過去に失敗したwpa_supplicantが残っている可能性があるので、killallする。
 
 ```
