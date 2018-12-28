@@ -15,6 +15,7 @@ Welcome to the making Robot Intelligence wiki!
 
 ここはしばらくは工事中で、体系だてて、すべてがそろっているわけではありませんので、悪しからず。
 
+* [[感覚運動写像とニューラルネットワーク]]
 * [[Debian note]] 
 * [[Python note]]
 * [[Raspi note]]
