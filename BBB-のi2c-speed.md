@@ -1,15 +1,13 @@
-===== I2C のクロックアップ =====
+## I2C のクロックアップ 
 
-FSF2COBJ の機体でhauteを実行すると，mpu9150のinitでエラー．
-i2c-1, i2c-2,ともに100kHzに戻した．throttle rateは200->150Hzに落ちるが，
-エラーで止まることはなくなる．
+i2cのクロック周波数を上げすぎると、センサーデバイスなどの読み取り時にエラーとなることがある。
+i2c-1, i2c-2,ともに100kHzに戻す．
+読み取りrateは落ちるがエラーで止まることはなくなる．
  
-
-
 /boot/uboot/dtbs/am335x-boneblack.dts
 の374行目辺りに有る，clock-frequency を16進数で指定する．
-  *100kHz=0x186a0
-  *400kHz=0x61a80
+*100kHz=0x186a0
+*400kHz=0x61a80
 
     # dtc -I dts -O dtb -o am335x-boneblack.dtb am335x-boneblack.dts
 
