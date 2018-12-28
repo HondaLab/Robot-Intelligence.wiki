@@ -1,3 +1,4 @@
+概略は下記の通りです。
 * [Raspbianのページ](https://www.raspberrypi.org/downloads/raspbian/)からイメージファイルをダウンロードする。
 * microSDカードにddコマンドで焼く
 * HDMIインターフェイスにディスプレイを、USBポートにキーボードとマウスをつなぐ
