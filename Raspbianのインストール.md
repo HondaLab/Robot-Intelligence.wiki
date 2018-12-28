@@ -1,1 +1,1 @@
-[[https://www.raspberrypi.org/downloads/raspbian/]]からRaspbianのイメージファイルをダウンロードする。
+[raspbian](https://www.raspberrypi.org/downloads/raspbian/)からRaspbianのイメージファイルをダウンロードする。
