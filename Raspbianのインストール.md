@@ -1,1 +1,2 @@
-[Raspbianのページ](https://www.raspberrypi.org/downloads/raspbian/)からイメージファイルをダウンロードする。
+* [Raspbianのページ](https://www.raspberrypi.org/downloads/raspbian/)からイメージファイルをダウンロードする。
+* microSDカードにddコマンドで焼く
