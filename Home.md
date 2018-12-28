@@ -16,4 +16,4 @@ Welcome to the making Robot Intelligence wiki!
 ここはしばらくは工事中で、体系だてて、すべてがそろっているわけではありませんので、悪しからず。
 
 * [[BBBのi2c speed]] 
-* [[Pythonでsocket通信する]]
+* [[Python note]]
