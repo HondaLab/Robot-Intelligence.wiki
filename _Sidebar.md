@@ -1,2 +1,3 @@
-* [[Python note]]
 * [[Debian note]]
+* [[Python note]]
+* [[Raspi note]]
