@@ -20,3 +20,4 @@ Welcome to the making Robot Intelligence wiki!
 * [[Python note]]
 * [[Raspi note]]
 * [[LEGO robot note]]
+* [[CAD-CAMとCNC]]
