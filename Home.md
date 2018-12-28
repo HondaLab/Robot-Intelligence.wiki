@@ -1,4 +1,4 @@
-Welcome to the textbook wiki!
+Welcome to the making Robot Intelligence wiki!
 # ロボット知能をつくる
 ロボット知能とは、実際に実空間の中で行動するための知能を指します。
 行動のための知能なので、コンピュータの中のAIとは違い、実際にセンサーで環境情報を読み取ったり、モーターを回して動き回るロボットをつくります。
