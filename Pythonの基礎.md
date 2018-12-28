@@ -670,9 +670,8 @@ Output関数の定義の中ではdictionaryという変数名がdicに対応し�
 Python には様々な既存のモジュールが準備されています。
 それらを自分のプログラムにimportすることで、使うことが出来ます。
 
-importの例：
-<code python import1.py>
-
+importの例：import1.py
+```
 import time as tm
 
 INTERVAL=10.0
@@ -687,8 +686,8 @@ while now-start <= INTERVAL:
 ```
 
 もちろん、自分でつくったプログラムをimportすることも出来ます。\\
-例：
-<code python import2.py>
+例：import2.py
+```
 import func1
 
 if __name__=="__main__":
@@ -712,7 +711,8 @@ if __name__=="__main__":
 ```
 
 例：先の課題でkakei2_func.pyというプログラム名で、Read_dic()という関数と、Total(dic,種類)という関数をつくっていたとすると、
-<code python import2.py>
+import2.py
+```
 import kakei2_func as f
 
 if __name__=="__main__":
@@ -730,7 +730,7 @@ if __name__=="__main__":
 オブジェクト指向とは、オブジェクトに対してメソッドを適用することで、アルゴリズムを構成することと言うこともできます。
 
 クラスは下記の様に定義します。
-<code python>
+```
 class クラス名:
    クラス変数 = ...
    def __init__(self,クラス引数): # コンストラクタ
@@ -753,7 +753,7 @@ class クラス名:
 ここでは、それらは省略します。
 
 オブジェクトをメインルーチンで生成します。
-<code python>
+```
 if __name__="__main__":
    オブジェクト = クラス名(クラス引数)
 ```
@@ -761,14 +761,16 @@ if __name__="__main__":
 メイン内で、オブジェクトを生成する際には、引数の前で指定する必要はありません。
 コンストラクタで定義したクラス引数だけを指定します。
 
-### 継承とコンストラクタ 
+### 継承とコンストラクタ
+``` 
   __init__
+```
 という特別な名前のメソッドをコンストラクタといいます。
 
 コンストラクタは、オブジェクトが生成されたときに、実行されます。
 
 たとえば、MTBクラスをつくるときに
-<code python>
+```
 class MTB(自転車):
    def __init__(self,色,サイズ):
       self.color = 色
@@ -796,7 +798,7 @@ MTBクラスはスーパークラスとして自転車クラスを継承して�
 もちろん、このようなコンポジションなしで、コンストラクタを構成することも可能です。
 
 メインルーチンで、
-<code python>
+```
 if __name__="__main__":
    My_MTB = MTB(赤, 19)
 ```
@@ -809,7 +811,7 @@ if __name__="__main__":
 オブジェクトに対して実行したい一連の処理を、クラス内のメソッドで定義します。
 そのクラスだけで通用する関数のようなものと思っても良いでしょう。
 
-<code python>
+```
 class MTB(自転車):
    def __init__(self,色,サイズ):
       self.color = 色
@@ -821,7 +823,7 @@ class MTB(自転車):
 ShowColorというメソッドでは、self.colorの標準出力が実行されています。
 
 メインルーチンで、
-<code python>
+```
 if __name__="__main__":
    My_MTB = MTB(赤, 19)
    
@@ -842,8 +844,8 @@ if __name__="__main__":
   * 家計簿辞書ファイルから、データを読み込み、複数のbookオブジェクトからなるリストをつくろう。また、その合計金額を計算する関数を作成してみよう。 
   * 月を指定してリスト表示と小計を求める関数を作成してみよう。
 
-<code python book1.py>
-
+book1.py
+```
 class Type:
    def __init__(self, date, price, note):
       self.date = date
