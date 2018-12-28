@@ -1,5 +1,0 @@
-#+BEGIN_QUOTE
-ddd
-#+END_QUOTE
-
-[[qq][dd]]
