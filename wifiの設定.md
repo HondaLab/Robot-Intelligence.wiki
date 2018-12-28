@@ -1,0 +1,1 @@
+WPA2方式の無線LANは、wpa_supplicantをつかって設定します。
