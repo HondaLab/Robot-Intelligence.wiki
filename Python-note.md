@@ -1,2 +1,2 @@
 # Python note
-[[Pythonで]]
+[[Pythonでsocket通信する]]
