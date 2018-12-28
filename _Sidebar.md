@@ -1,3 +1,4 @@
+* [[感覚運動写像とニューラルネットワーク]]
 * [[Debian note]]
 * [[Python note]]
 * [[Raspi note]]
