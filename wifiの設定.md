@@ -2,7 +2,7 @@ WPA2方式の無線LANは、wpa_supplicantをつかって設定します。
 
 wpasupplicantがインストールされていない場合、インストールする。
 
-# apt-get install wpasupplicant
+  # apt-get install wpasupplicant
 
 暗号化されたpassphraseを生成して、ファイルに追加。既存のssid, passphraseがあったら、重複しないように その内容を整理。
 
