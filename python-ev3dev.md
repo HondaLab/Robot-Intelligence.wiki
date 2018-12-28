@@ -17,3 +17,72 @@ LargerMotorクラスを継承した。
 
 また、回転強度 val を -100 < val < +100 
 で指定するようにした。
+
+```
+import ev3dev.ev3 as ev3
+import time
+import random
+
+class Motor(ev3.LargeMotor):
+   #def __init__(self,out):
+   #   super().__init__(self,out)
+
+   def run(self,val):
+      val=val*10
+      self.run_forever(speed_sp=val)
+      time.sleep(0.01)
+      self.reset()
+      #print(val)
+      
+if __name__ == '__main__':
+
+   ma=Motor('outA')
+   ma.reset()
+   md=Motor('outD')
+   md.reset()
+   us=ev3.UltrasonicSensor('in4')
+
+   color=ev3.ColorSensor('in3')
+
+   dist_min=300
+   dt=0.01
+   t=0.0
+   turn=50
+   turn_time=0.5
+   while(color.value()==0):
+      try:
+         dist=us.value()
+         fwd=int(dist/2550.0*500.0)
+         #print(fwd)
+         if fwd>100:
+           fwd=100 
+         if dist<dist_min:
+            rand=random.randint(0,100)
+            if rand < 50:
+               t=0
+               while t<turn_time:
+                  ma.run(-turn)
+                  md.run(turn)
+                  t=t+dt
+            else:
+               t=0
+               while t<turn_time:
+                  ma.run(turn)
+                  md.run(-turn)
+                  t=t+dt
+         else:
+            ma.run(fwd)
+            md.run(fwd)
+         time.sleep(0.02)
+         t=t+dt
+
+      except KeyboardInterrupt:
+         ma.stop()
+         md.stop()
+         ma.reset()
+         md.reset()
+         break
+
+   ma.reset()
+   md.reset()
+```
