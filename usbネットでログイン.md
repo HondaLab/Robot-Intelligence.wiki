@@ -12,8 +12,8 @@ dmesg
 ## EV3のWireless and Networks
 から  All Network Connections　を選んで，load linux default を選ぶ．
 
-
-EV3の液晶ディスプレイを覗くと、上部にIPアドレスが10.42.0.3などと表示されているはずです。
+設定が終わりしばらくすると，
+EV3の液晶の上部にIPアドレスが10.42.0.3などと表示されます．
 
 そこで、DebianPC側で
 ```
