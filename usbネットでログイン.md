@@ -22,3 +22,23 @@ DebianPCからEV3のrobotというIDでログインします。
 ssh robot@10.42.0.3
 ```
 初期パスワードは maker になっています。
+
+```
+robot@10.42.0.3's password: 
+             _____     _
+   _____   _|___ /  __| | _____   __
+  / _ \ \ / / |_ \ / _` |/ _ \ \ / /
+ |  __/\ V / ___) | (_| |  __/\ V /
+  \___| \_/ |____/ \__,_|\___| \_/
+
+Debian jessie on LEGO MINDSTORMS EV3!
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+Last login: Wed Jul 25 14:18:44 2018 from 10.42.0.1
+```
+
