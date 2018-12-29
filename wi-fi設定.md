@@ -5,8 +5,21 @@ All Netowk Connections でIPアドレスなどを手動で設定すると，外�
 ## USBでログインしてwpa_supplicant
 USBネットワークでログインしている場合は，コマンドを実行するか，スクリプトを作成することで，wifiを有効にすることができる．
 
-confファイルを作成する．
+### IPアドレスなど設定する
+```
+ifconfig インターフェイス名 172.16.1.xxx
+ifconfig インターフェイス名 netmask 255.255.255.0
+```
+
+### confファイルを作成する．
 ```
 cd /etc/wpa_supplicant
 wpa_passphrase ESSID KEY >> wpa_supplicant.conf
 ```
+
+### wpa_supplicantの実行
+```
+pkill wpa_supplicant
+wpa_supplicant -iインターフェイス名 -c/etc/wpa_supplicant/wpa_supplicant.conf &
+```
+pkill はすでに実行されているwpa_supplicantがある場合，必要である．
