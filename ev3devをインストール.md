@@ -3,7 +3,9 @@
 センサーやモーターをつないでロボットをつくれます。
 
 オリジナルなOSがプレインストールされていますが、ev3devを利用すると、より自由にプログラミングできます。
-[ev3dev home](https://www.ev3dev.org/)
+
+
+[[https://www.ev3dev.org/downloads/]] EV3 Download
 
 
 ```
@@ -11,4 +13,5 @@ dmesg
 ```
 
 参考：
+ * [ev3dev home](https://www.ev3dev.org/)
  * [[https://www.ev3dev.org/downloads/]] EV3 Download
