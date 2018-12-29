@@ -27,3 +27,4 @@ pkill はすでに実行されているwpa_supplicantがある場合，必要で
 ## systemdに登録
 上記の設定は再起動するたびに必要になる．
 スクリプトを作成して，起動時に自動的に実行するためには，stretchの場合，systemdに登録する必要がある．
+参考：[[https://qiita.com/tkato/items/6a227e7c2c2bde19521c]]
