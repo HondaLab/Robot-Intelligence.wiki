@@ -7,10 +7,17 @@
 
 [Download ev3dev](https://www.ev3dev.org/downloads/)
 
-
+dmesgでmicroSDのデバイス名を確認する．
 ```
 dmesg
 ```
+
+/dev/sdcの場合，
+```
+dd bs=2M if=ev3dev-stretch-ev3-generic-2018-11-13.img of=/dev/sdc
+```
+
+
 
 参考：
  * [ev3dev home](https://www.ev3dev.org/)
