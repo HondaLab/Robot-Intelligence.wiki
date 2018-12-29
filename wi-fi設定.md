@@ -23,3 +23,7 @@ pkill wpa_supplicant
 wpa_supplicant -iインターフェイス名 -c/etc/wpa_supplicant/wpa_supplicant.conf &
 ```
 pkill はすでに実行されているwpa_supplicantがある場合，必要である．
+
+## systemdに登録
+上記の設定は再起動するたびに必要になる．
+スクリプトを作成して，起動時に自動的に実行するためには，stretchの場合，systemdに登録する必要がある．
