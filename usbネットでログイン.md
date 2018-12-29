@@ -9,6 +9,10 @@ dmesg
 の様な表示がある。
 この場合、EV3につないだUSBはenp0s20f0u3u3として認識されている。
 
+## EV3のWireless and Networks
+から  All Network Connections　を選んで，load linux default を選ぶ．
+
+
 EV3の液晶ディスプレイを覗くと、上部にIPアドレスが10.42.0.3などと表示されているはずです。
 
 そこで、DebianPC側で
