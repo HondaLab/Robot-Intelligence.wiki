@@ -5,11 +5,11 @@ Welcome to the making Robot Intelligence wiki!
 
 ロボット知能を実際につくる際に必要となる、いくつかの項目についてい、ここにまとめます。
 大雑把に分類すると、
-  * 感覚運動写像やニューラルネットワークなど理論　[[感覚運動写像とニューラルネットワーク]]
-  * ネットワークやPythonプログラミングなどのソフトウェア[[Debian note]] [[Python note]]
-  * サーボモータやセンサーなど、EV3や電子回路など[[LEGO robot note]]
-  * ラズパイを利用するためのOS(Debian)[[Raspi note]]
-  * ロボットの筐体を作成するためのCNC[[CAD-CAMとCNC]]
+  * 感覚運動写像やニューラルネットワークなどの理論（[[感覚運動写像とニューラルネットワーク]]）
+  * ネットワークやPythonプログラミングなどのソフトウェア（[[Debian note]]， [[Python note]]）
+  * サーボモータやセンサーなど、EV3や電子回路など（[[LEGO robot note]]）
+  * ラズパイを利用するためのOS(Debian)など（[[Raspi note]]，[[Debian note]]）
+  * ロボットの筐体を作成するためのCNCなど（[[CAD-CAMとCNC]]）
 
 などがあります。
 
