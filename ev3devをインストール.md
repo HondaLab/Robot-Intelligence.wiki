@@ -11,6 +11,11 @@ dmesgでmicroSDのデバイス名を確認する．
 ```
 dmesg
 ```
+あるいは，tailコマンドで，/var/log/messagesを観察する．
+```
+sudo tail -f /var/log/messages
+```
+
 
 /dev/sdcの場合，
 ```
