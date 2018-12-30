@@ -4,7 +4,9 @@ LEGO EV3用のDebian は ev3devである。
 ev3devには python-ev3devというパッケージが含まれており、それを使うと、
 モーターやセンサーを簡単に利用できる。
 
-[[http://yakushi.shinshu-u.ac.jp/robotics/?EV3]]
+ * 公式マニュアル[[https://media.readthedocs.org/pdf/python-ev3dev/latest/python-ev3dev.pdf]]
+ * ロボティクス入門ゼミ[[http://yakushi.shinshu-u.ac.jp/robotics/?EV3]]
+
 
 モーターはLargeMotorというクラスのインスタンスとしてつくり、
 run_foreverなどのメソッドで回す。
