@@ -7,6 +7,8 @@ ev3devには python-ev3devというパッケージが含まれており、それ
  * 公式マニュアル[[https://media.readthedocs.org/pdf/python-ev3dev/latest/python-ev3dev.pdf]]
  * ロボティクス入門ゼミ[[http://yakushi.shinshu-u.ac.jp/robotics/?EV3]]
 
+プログラム例：
+ * [[数秒間モーターを回転]]
 
 モーターはLargeMotorというクラスのインスタンスとしてつくり、
 run_foreverなどのメソッドで回す。
