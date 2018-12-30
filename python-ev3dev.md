@@ -93,3 +93,5 @@ if __name__ == '__main__':
 
 ## 参考
 [[https://qiita.com/haneuma/items/a301186d832beee639d0]]
+
+[[LEGO robot note]]にもどる
