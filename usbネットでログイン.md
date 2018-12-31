@@ -1,4 +1,6 @@
 EV3とDebianPCをUSBケーブルでつなぐと、ネットワークとして利用できる。
+
+DebianPCで
 ```
 dmesg
 ```
