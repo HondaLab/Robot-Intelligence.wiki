@@ -24,3 +24,5 @@ print(ss.value())
 ss=ev3.SoundSensor('in1')
 print(ss.value())
 ```
+
+[[python ev3dev]]にもどる
