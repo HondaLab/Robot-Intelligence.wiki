@@ -2,6 +2,8 @@
 Wireless and Networks 内のWi-FiをPower Onにし，ESSIDとPASSWDを入力する．
 All Netowk Connections でIPアドレスなどを手動で設定すると，外部からログインできる．
 
+[参考](https://afrel.co.jp/archives/16530)
+
 ## USBでログインしてwpa_supplicant
 USBネットワークでログインしている場合は，コマンドを実行するか，スクリプトを作成することで，wifiを有効にすることができる．
 
