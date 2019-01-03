@@ -15,3 +15,5 @@ Welcome to the making Robot Intelligence wiki!
 
 ここはしばらくは工事中で、体系だてて、すべてがそろっているわけではありませんので、悪しからず。
 
+[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.ja)
+
