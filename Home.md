@@ -20,6 +20,7 @@ Welcome to the making Robot Intelligence wiki!
 「継承」とうのがわかりにくいのですが，要するに，ここの内容をコピーしたり改変したりしてつくったコードなどは，それもCC BY-SA 3.0のライセンスじゃなきゃいけないということです．
 All right reserved とかに変えてはいけないということです．自由を保証するということですね．
 All right reservedのプログラムを作りたい方は，ゼロから全部自分で書きましょう．
+
 Good Luck!
 
 
