@@ -15,5 +15,6 @@ Welcome to the making Robot Intelligence wiki!
 
 ここはしばらくは工事中で、体系だてて、すべてがそろっているわけではありませんので、悪しからず。
 
-[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.ja)
+このwikiの内容はすべて[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.ja)に従うこととします．
+簡単に言うと，コピーも改変も自由です．ただし無保証で，なおかつライセンスの明記と継承をお願いします．
 
