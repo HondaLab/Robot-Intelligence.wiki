@@ -17,4 +17,10 @@ Welcome to the making Robot Intelligence wiki!
 
 このwikiの内容はすべて[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.ja)に従うこととします．
 簡単に言うと，コピーも改変も自由です．ただし無保証で，なおかつライセンスの明記と継承をお願いします．
+「継承」とうのがわかりにくいのですが，要するに，ここの内容をコピーしたり改変したりしてつくったコードなどは，それもCC BY-SA 3.0のライセンスじゃなきゃいけないということです．
+All right reserved とかに変えてはいけないということです．自由を保証するということですね．
+All right reservedのプログラムを作りたい方は，ゼロから全部自分で書きましょう．
+Good Luck!
+
+
 
