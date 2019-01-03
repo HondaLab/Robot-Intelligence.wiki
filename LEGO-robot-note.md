@@ -10,4 +10,4 @@ EV3のCPUはラズパイなどと比べても、それほど高性能ではな�
 * [[wi-fi設定]]
 * [[python-ev3dev]]
 
-[Bulding-tutorial](http://robotsquare.com/category/tutorials/ev3-building-tutorials/)
+[Bulding-tutorial](http://robotsquare.com/category/tutorials/ev3-building-tutorials/) by Laurens Valk 
