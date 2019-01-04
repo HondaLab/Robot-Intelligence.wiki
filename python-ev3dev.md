@@ -22,6 +22,8 @@ ev3devには python-ev3devというパッケージが含まれており、それ
 単純に組み合わせただけでも，４ｘ３＝１２種類の，入力-->出力の組み合わせが考えられます．
 複数入力 --> 複数出力ももちろん可能なので，感覚運動写像の可能性は無限に広がりそうです．
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Sowh-eHuF7Y" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 ## モーターを回転させるプログラム例
 モーターはLargeMotorというクラスのインスタンスとしてつくり、
 run_foreverなどのメソッドで回す。
