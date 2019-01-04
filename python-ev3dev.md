@@ -7,12 +7,12 @@ ev3devには python-ev3devというパッケージが含まれており、それ
  * 公式マニュアル[[https://media.readthedocs.org/pdf/python-ev3dev/latest/python-ev3dev.pdf]]
  * ロボティクス入門ゼミ[[http://yakushi.shinshu-u.ac.jp/robotics/?EV3]]
 
-プログラム例：
-
+入力系プログラム例：
  * [[タッチセンサーでループを止める]]
  * [[NXTの音センサーをつかう]]
  * [[超音波センサーで距離を測る]]
  * [[ジャイロセンサーで角度と角速度を測る]]
+出力系プログラム例：
  * [[LEDの色と明るさをコントロールする]]
  * [[数秒間モーターを回転]]
  * [[しゃべるEV3]]
