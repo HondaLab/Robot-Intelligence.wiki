@@ -22,7 +22,9 @@ ev3devには python-ev3devというパッケージが含まれており、それ
 単純に組み合わせただけでも，４ｘ３＝１２種類の，入力-->出力の組み合わせが考えられます．
 複数入力 --> 複数出力ももちろん可能なので，感覚運動写像の可能性は無限に広がりそうです．
 
-[日本語をしゃべるEV3](https://youtu.be/Sowh-eHuF7Y)
+## 実行例動画
+* [日本語をしゃべるEV3](https://youtu.be/Sowh-eHuF7Y)
+* [喋りかけると時刻を教える](https://youtu.be/5nhZ2Samfmc)
 
 ## 参考
 [[https://qiita.com/haneuma/items/a301186d832beee639d0]]
