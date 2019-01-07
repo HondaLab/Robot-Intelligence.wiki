@@ -12,6 +12,7 @@ Welcome to the making Robot Intelligence wiki!
   * ロボットの筐体を作成するためのCNCなど（[[CAD-CAMとCNC]]）
 
 などがあります。
+![しゃべるEV3](https://youtu.be/Sowh-eHuF7Y)
 
 ここはしばらくは工事中で、体系だてて、すべてがそろっているわけではありませんので、悪しからず。
 
