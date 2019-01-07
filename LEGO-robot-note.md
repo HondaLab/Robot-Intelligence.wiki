@@ -9,6 +9,7 @@ EV3のCPUはラズパイなどと比べても、それほど高性能ではな�
 * [[usbネットでログイン]]
 * [[wi-fi設定]]
 * [[python-ev3dev]]
+* [ベースモデル組み立て説明](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-driving-base-79bebfc16bd491186ea9c9069842155e.pdf)
 * [Bulding-tutorial](http://robotsquare.com/category/tutorials/ev3-building-tutorials/) by Laurens Valk 
 
 このwiki内の説明では，EV3ロボットに接続するPCの方もDebianを使うことを前提とします．
