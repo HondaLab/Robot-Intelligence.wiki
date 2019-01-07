@@ -13,7 +13,7 @@ Welcome to the making Robot Intelligence wiki!
 
 などがあります。
 
-[![しゃべるEV3](https://img.youtube.com/vi/Sowh-eHuF7Y/0.jpg)](https://youtu.be/Sowh-eHuF7Y)
+[![しゃべるEV3](https://img.youtube.com/vi/Sowh-eHuF7Y/0.jpg|height=100px)](https://youtu.be/Sowh-eHuF7Y)
 
 
 ここはしばらくは工事中で、体系だてて、すべてがそろっているわけではありませんので、悪しからず。
