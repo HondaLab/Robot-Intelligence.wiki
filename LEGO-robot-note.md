@@ -9,5 +9,7 @@ EV3のCPUはラズパイなどと比べても、それほど高性能ではな�
 * [[usbネットでログイン]]
 * [[wi-fi設定]]
 * [[python-ev3dev]]
+* [Bulding-tutorial](http://robotsquare.com/category/tutorials/ev3-building-tutorials/) by Laurens Valk 
 
-[Bulding-tutorial](http://robotsquare.com/category/tutorials/ev3-building-tutorials/) by Laurens Valk 
+このwiki内の説明では，EV3ロボットに接続するPCの方もDebianを使うことを前提とします．
+しかし，PCの側のOSがDebianである必要は必ずしもなく，EV3にログイン(ssh)できれば，WindowsやMacでも同様のことは可能です．
