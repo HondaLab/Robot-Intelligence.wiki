@@ -21,6 +21,9 @@ Welcome to the making Robot Intelligence wiki!
 All right reserved とかに変えてはいけないということです．自由を保証するということですね．
 All right reservedのプログラムを作りたい方は，ゼロから全部自分で書きましょう．
 
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/"><img alt="クリエイティブ・コモンズ・ライセンス" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/3.0/88x31.png" /></a><br />この 作品 は <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/">クリエイティブ・コモンズ 表示 - 継承 3.0 非移植 ライセンス</a>の下に提供されています。
+
+
 Good Luck!
 
 
