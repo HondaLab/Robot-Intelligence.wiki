@@ -29,13 +29,11 @@ GUIの基本部品、窓やボタンなどのことをwidgetといいます。
 そのほかのwidgetについても、基本的な考え方は同様です。
 オプションなどについて他のサイトや書籍などを参考にしながらプログラミングするとよいでしょう。
 
-[[https://www.nakamuri.info/mw/index.php/%E3%81%84%E3%82%8D%E3%81%84%E3%82%8D%E3%81%AA%E3%82%A6%E3%82%A3%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88|いろいろなwidget]]
 https://www.nakamuri.info/mw/index.php/いろいろなウィジェット
 
 基本的な考え方は、Frameという枠widgetの中に、ボタンや文字入力枠やテキスト表示などを並べて行きます。
 それぞれのwidgetがクラスで定義されたオブジェクト（インスタンス）として扱われていきます。
 
-![kakeibo_image](https://photos.google.com/photo/AF1QipPIydlDHVDHFLkjjo1QtiYPkqTTc1XxFuIbhDMp)
  ![](https://github.com/HondaLab/textbook/blob/master/screenshot_at_2018-11-20_19-00-34.png)
 
 ## 基本構成
