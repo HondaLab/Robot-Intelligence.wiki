@@ -34,7 +34,8 @@ https://www.nakamuri.info/mw/index.php/いろいろなウィジェット
 
 基本的な考え方は、Frameという枠widgetの中に、ボタンや文字入力枠やテキスト表示などを並べて行きます。
 それぞれのwidgetがクラスで定義されたオブジェクト（インスタンス）として扱われていきます。
-{{:5.ノート・note:python_note:screenshot_at_2018-11-20_19-00-34.png?600|}}
+
+![kakeibo_image](https://photos.google.com/photo/AF1QipPIydlDHVDHFLkjjo1QtiYPkqTTc1XxFuIbhDMp)
  
 
 ## 基本構成
