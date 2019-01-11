@@ -1,4 +1,4 @@
-## tkinterでGUI 
+
 GUIとはGraphical User Interfaceの略語です。
 最近のコンピュータやスマホは、すべてGUIが最初から起動しています。
 あらためてそれらをGUIだと意識することは少ないかもしれません。
