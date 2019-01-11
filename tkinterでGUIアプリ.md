@@ -36,7 +36,7 @@ https://www.nakamuri.info/mw/index.php/いろいろなウィジェット
 それぞれのwidgetがクラスで定義されたオブジェクト（インスタンス）として扱われていきます。
 
 ![kakeibo_image](https://photos.google.com/photo/AF1QipPIydlDHVDHFLkjjo1QtiYPkqTTc1XxFuIbhDMp)
- 
+ ![](https://github.com/HondaLab/textbook/blob/master/screenshot_at_2018-11-20_19-00-34.png)
 
 ## 基本構成
 全体をMenu + Button + Text という3つの要素から構成すします。
