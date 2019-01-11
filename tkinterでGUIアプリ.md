@@ -58,38 +58,38 @@ import tkinter.scrolledtext as S
 import tkinter.filedialog as D
 import os
 from subprocess import Popen
-'''
+```
 ### Tk.Frameを継承してFrameクラスを作る 
 
-'''
+```
 class Frame(Tk.Frame):
           
    def __init__(self, master=None):
       Tk.Frame.__init__(self, master)
       self.master.title('簡易的なeditor 1.0')
-'''
+```
 
 ### ScrolledテキストFrame 
-'''
+```
      f_txt=Tk.Frame(self,relief=Tk.RIDGE, bd=2)
      self.txt = S.ScrolledText(f_txt, font=('Helvetica', '14'))
      self.txt.pack()
      f_txt.pack(side=Tk.BOTTOM)
-'''
+```
 
 ### メイン 
-'''
+```
 if __name__ == '__main__':
    f = Frame()
    f.pack()
    f.mainloop()
-'''
+```
 
 ### 課題1 
 だたのフレームを表示するだけのPythonプログラムを作って、実行してみよう
 ## Menuをつくる
 コンストラクタのなかに、menu_barをつくっていく
-'''
+```
       menu_bar = Tk.Menu(self, tearoff=0)
       # File
       menu_file = Tk.Menu(menu_bar, tearoff=0)
@@ -111,17 +111,15 @@ if __name__ == '__main__':
       menu_edit.add_command(label=u'カーソルのある行を削除', command=self.delete_line, 
                accelerator = 'Shift-Del')
 
-
-
-'''
+```
 
 ### Menuを追加 
-'''
+```
       try: 例外処理（実行中のエラー）
            self.master.config(menu=menu_bar)     # メニューバーをmasterに配置
       except AttributeError:
          self.master.Tk.call(master, "config", "-menu", menu_bar)
-'''
+```
 
 ### 課題2 
 先に作った、ただフレームを表示するだけのプログラムにMenuを追加してみよう。
@@ -129,7 +127,7 @@ commandに指定する関数はまだ作っていないので、省略してく�
 何も実行されないMenuをつくります。
 関数は後ほど作ります。
 ## ボタンFrame 
-'''
+```
      f_btn=Tk.Frame(self,relief=Tk.FLAT, bd=2)
      # Button
      Tk.Button(f_btn, text='Load', command=self.open_memo, relief=Tk.FLAT).pack(side=Tk.LEFT)   
@@ -137,7 +135,7 @@ commandに指定する関数はまだ作っていないので、省略してく�
      Tk.Button(f_btn, text='terminal', command=self.mate_term, relief=Tk.FLAT).pack(side=Tk.LEFT)  
      Tk.Button(f_btn, text='Exit', command=self.exit, relief=Tk.FLAT).pack(side=Tk.LEFT)   
      f_btn.pack(side=Tk.TOP)
-'''
+```
  
 ### 課題3 
 コンストラクタ内にボタンFrameを追加しよう。
@@ -147,24 +145,24 @@ commandなどの引数の中で指定される関数のことをコールバッ�
 以下に定義していきます。
 
 ### ボタンで実行する関数 
-'''
+```
    def mate_term(self, event=None):
       cmd = "mate-terminal &"
       os.system(cmd)
 
-'''
+```
 
 ### ファイル新規作成 
-'''
+```
    def new_memo(self, event=None):
        self.file_name=None
        self.master.title(os.name=='posix' and 'untitled' or u'無題')
        self.txt.delete('1.0', Tk.END)
-'''
+```
  
 
 ### ファイルを開く 
-'''
+```
    def open_memo(self, event=None):
        fname = D.askopenfilename(filetypes =[('Python Files', '*.py'), ('text files', '*.txt'), ('all files', '*.*')])
                                     
@@ -182,10 +180,10 @@ commandなどの引数の中で指定される関数のことをコールバッ�
       if fname:
           cmd = "gvim "+fname 
           vi = Popen( cmd .strip().split(" ") )  #プロセス生成
-'''
+```
 
 ### 保存関数 
-'''
+```
    def save(self, f):
       f.write(self.txt.get('1.0', Tk.END)) 
       f.close()           
@@ -195,19 +193,19 @@ commandなどの引数の中で指定される関数のことをコールバッ�
          self.save(open(self.file_name, 'w'))
       else:
          self.saveas_memo()
-'''
+```
 ### ファイル名をつけて保存関数 
-'''
+```
    def saveas_memo(self):
       fname = D.asksaveasfilename(filetypes =[('Python Files', '*.py'), ('text files', '*.txt', '*.py')])
       if fname:
          self.save(open(fname, 'w'))
          self.file_name=fname
          self.master.title(fname)
-'''
+```
  
 ### 編集関数 
-'''
+```
    def select_all(self, event=None):
       self.txt.tag_add(Tk.SEL, '1.0', Tk.END+'-1c')
       self.txt.mark_set(Tk.INSERT, '1.0')
@@ -234,12 +232,12 @@ commandなどの引数の中で指定される関数のことをコールバッ�
    def delete_line(self, event=None):
       self.txt.delete(Tk.INSERT + " linestart", Tk.INSERT + " lineend")
 
-'''
+```
 ### 終了関数 
-'''
+```
    def exit(self, event=None):
       self.master.destroy()
-'''
+```
 
 
 ### 課題4 
@@ -249,10 +247,10 @@ commandなどの引数の中で指定される関数のことをコールバッ�
 
 ### 文字ラベル 
 フレーム内に短い文字列を表示するときには、Labelを用いる。
-'''
+```
 label1=tk.Label(フレーム名, text="表示文字列")
 label1.pack(side=tk.LEFT)
-'''
+```
 ここで、「フレーム名」とは、ボタンフレームの際のf_btnのような、Frameクラスあるいは、LabelFrameクラスのインスタンスのことです。
 
 表示する文字列は、上記のように、Labelのtextキーワードで指定する。
@@ -260,25 +258,25 @@ packを実行して、フレームにこのLabelを貼り付ける。
 
 ### grid 
 ボタンの場合も同様だが、ラベルも、Frame内の配置を細かく指定したい場合には、gridを用いる。
-'''
+```
 label1.grid(row=0, column=0, sticky=tk.W)
-'''
+```
 貼り付ける行をrowで、列をcolumnで指定する。この値を調節することで、ButtonやLabelの配置を細かく指定できる。
 stickyをtk.Wとすることで左寄せで表示する。
 
 ### 入力Entry 
 文字の入力はEntryを用いて行う。
-'''
+```
 entry1= = tk.Entry(フレーム名)
 entry1.insert(tk.END, "デフォルト文字列")
 entry1.grid(row=0, column=1, sticky=tk.W)
-'''
+```
 Entryにはデフォルト文字列をinsertメソッドで指定することができる。
 
 Entryに入力した文字列はget()メソッドで読み取ることができる。
-'''
+```
 food=food+ int(entry1.get())
-'''
+```
 たとえば、ここでは、entry1に入力された数値をfoodという変数に整数として足した。
 
 ### 課題5 
@@ -289,24 +287,24 @@ food=food+ int(entry1.get())
 表示用の窓を用意してその中に文字列などを表示することができる。
 
 Toplevelを用いる。
-'''
+```
 text_win=tk.Toplevel()
 text_win.title('文字列表示用の窓')
 text_win.geometry('+100+600')
 text_frame=tk.Frame(text_win) # text_win用のフレーム
 text_frame.pack(side=tk.TOP, fill, tk.X)
-'''
+```
 この例では、サイズが100x600の窓にtext_frameというフレームを配置している。
 
 ### テキストの表示 
 TextをFrameに配置して、insertメソッドで文字列を表示する。
-'''
+```
 text=tk.Text(text_frame)
 ・・・
 text.insert('1.0',文字列)
 
 text.grid(row=0, column=0, sticky=tk.N)
-'''
+```
 最初の'1.0'はその文字列のindexです。
 
 ### 課題6 
