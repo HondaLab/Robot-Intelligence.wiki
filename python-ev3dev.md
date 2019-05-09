@@ -5,6 +5,7 @@ ev3devには python-ev3devというパッケージが含まれており、それ
 モーターやセンサーを簡単に利用できる。
 
  * 公式マニュアル：[[https://media.readthedocs.org/pdf/python-ev3dev/latest/python-ev3dev.pdf]]
+ * https://sites.google.com/site/ev3python/learn_ev3_python/using-sensors
  * ロボティクス入門ゼミ：[[http://yakushi.shinshu-u.ac.jp/robotics/?EV3]]
 
 入力系プログラム例：
