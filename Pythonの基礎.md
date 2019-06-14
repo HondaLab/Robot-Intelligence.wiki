@@ -618,7 +618,7 @@ keyとして、"日付"、"金額"、"種類"、"備考"をもち、
 例
 <code python func1.py>
 
-### 関数の例 2018 11/8
+### 関数の例 
 ```
 def Output(dictionary): # 辞書を標準出力する関数
    for item in dictionary:
