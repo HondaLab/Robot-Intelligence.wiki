@@ -38,8 +38,9 @@ Welcome to the making Robot Intelligence wiki!
 
 ここはしばらくは工事中で、体系だてて、すべてがそろっているわけではありませんので、悪しからず。
 
-## 参考文献
-「ロボットインテリジェンス」浅田 稔，國吉康夫（岩波講座 ロボット学4 (2006)) 
+## 参考
+  * 「ロボットインテリジェンス」浅田 稔，國吉康夫（岩波講座 ロボット学4 (2006)) 
+  * Facebook: https://www.facebook.com/FSFRB/
 
 ### ライセンスなどについて
 このwikiの内容はすべて[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.ja)に従うこととします．
