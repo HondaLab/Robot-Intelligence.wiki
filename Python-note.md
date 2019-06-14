@@ -7,7 +7,7 @@
 * [[pigpioで超音波センサー]]
 * [[PWMでサーボモーター]]
 * [[リアルタイムキー入力]]
-* [[Pythonでsocket通信する]]
+* [[Pythonでsocket通信する|nonblocking通信]]
 * [[Picameraの利用とOpenCV]]
 * [[tkinterでGUIアプリ]]
 
