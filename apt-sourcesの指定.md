@@ -4,3 +4,10 @@ DebianやUbuntuなどでは，アプリケーションパッケージは，apt-g
 逆に言うと，依存関係を手動で解決しながらインストールすることも可能です．
 その場合には，dpkg -i コマンドを利用します．
 しかし，aptitude/apt-getを使うほうが圧倒的に手軽にアプリケーションのインストールやアップグレードができます．
+
+**sources.listファイルにアクセス先を指定する
+/etc/apt/sources.list というファイルの中に
+   
+   deb http://ftp.nara.wide.ad.jp/debian buster main contrib non-free
+
+という行を書き込む
