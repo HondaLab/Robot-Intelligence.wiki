@@ -1,5 +1,6 @@
 * [[wifiの設定]]
 * [[BBBのi2c speed]]
 * [[systemdでbootプロセス制御]]
+* [apt sources](https://github.com/HondaLab/Robot-Intelligence/wiki/apt-sources%E3%81%AE%E6%8C%87%E5%AE%9A)
 
 [[Home]]にもどる
