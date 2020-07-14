@@ -13,10 +13,9 @@ DebianPCで
 の様な表示があるはずです．
 この場合、EV3につないだUSBはenp0s20f0u3u3として認識されていることが分かります．
 
-あるいは
-```
-# ifconfig
-```
+あるいは ifconfig コマンドやiwconfigコマンドを実行してみると，usb LANインターフェイス名が
+表示されるので，以下ではそれを用います．
+
 
 ## EV3の小型液晶に示された「Wireless and Networks」という項目
 から  All Network Connections　を選んで，load linux default を選ぶ．
