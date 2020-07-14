@@ -17,17 +17,20 @@ DebianPCで
 表示されるので，以下ではそれを用います．
 
 
-## EV3の小型液晶に示された「Wireless and Networks」という項目
-から  All Network Connections　を選んで，load linux default を選ぶ．
+## EV3の小型液晶
+に示された「Wireless and Networks」という項目から  All Network Connections　を選んで，load linux default を選ぶ．
 
 設定が終わりしばらくすると，
 EV3の液晶の上部にIPアドレスが10.42.0.3などと表示されます．
 
-そこで、DebianPC側で
+## DebianPC側で
 ```
-ifconfig enp0s20f0u3u3 10.42.0.1
+# ifconfig enp0s20f0u3u3 10.42.0.1
 ```
 と、アドレスをそれにあわせることで、通信可能となります。
+最初の３桁がネットワークアドレスなので，EV3のものと同じにします．
+最後の１桁はホストアドレスなので，EV3とは異なる0 〜 255のいずれかの値にしますが，
+ここでは "1"としました．
 
 DebianPCからEV3のrobotというIDでログインします。
 ```
