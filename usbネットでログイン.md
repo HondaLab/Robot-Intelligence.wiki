@@ -1,6 +1,7 @@
 LEGO EV3とDebianPCを，USBケーブルでつなぐとネットワークとして利用できます．
 USBケーブルはEV3側がミニUSBインターフェイスのものを用いてください．
 
+## usb LANのインターフェイスを探す．
 DebianPCで
 ```
 # dmesg | grep usb
@@ -11,6 +12,11 @@ DebianPCで
 ```
 の様な表示があるはずです．
 この場合、EV3につないだUSBはenp0s20f0u3u3として認識されていることが分かります．
+
+あるいは
+```
+# ifconfig
+```
 
 ## EV3の小型液晶に示された「Wireless and Networks」という項目
 から  All Network Connections　を選んで，load linux default を選ぶ．
