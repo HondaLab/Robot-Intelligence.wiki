@@ -3,9 +3,9 @@ USBケーブルはEV3側がミニUSBインターフェイスのものを用い�
 
 DebianPCで
 ```
-dmesg | grep usb
+# dmesg | grep usb
 ```
-を実行すると、
+を実行します．ただし #はrootのプロンプトです．
 ```
 [31550.509342] cdc_ether 1-3.3:1.0 enp0s20f0u3u3: renamed from usb0
 ```
