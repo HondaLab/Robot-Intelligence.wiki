@@ -7,11 +7,9 @@
 
 [Download ev3dev](https://www.ev3dev.org/downloads/)
 
-dmesgでmicroSDのデバイス名を確認します
-```
-dmesg
-```
-あるいは，tailコマンドで，/var/log/messagesを観察してください．
+dfコマンドなどででmicroSDのデバイス名を確認します．
+
+あるいは，microSD カードを挿入するときに，tailコマンドで，/var/log/messagesを観察してください．
 ```
 sudo tail -f /var/log/messages
 ```
