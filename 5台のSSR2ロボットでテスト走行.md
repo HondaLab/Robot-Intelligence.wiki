@@ -10,7 +10,7 @@ ssr101, ssr102, ssr103, ssr104, ssr105 の５台で，b,alpha, alpha2を調整�
 |  104  |  200  |  400  |  右回り  |  4.2  |  3  |
 |  105  |  300  |  500  |  右回り  |  4.2  |  3  |
 
-![5robots_1](https://user-images.githubusercontent.com/67769258/87916893-0e866e00-caaf-11ea-8a5e-48b946299638.png)
+https://github.com/HondaLab/Robot-Intelligence/tree/master/Pics/2020_7_8_graph/1%E5%9B%9E%E7%9B%AE_5%E5%8F%B0
 
 ## 実験２回目
 |  ssr  |  左センサ b  |  右センサ b  |  進行方向  |  alpha1  |  alpha2  |
