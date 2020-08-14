@@ -1,3 +1,4 @@
+* [[viで翔ぶが如く編集する]]
 * [[wifiの設定]]
 * [[BBBのi2c speed]]
 * [[systemdでbootプロセス制御]]
