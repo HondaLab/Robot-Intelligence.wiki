@@ -98,7 +98,7 @@ Jupyter Notebookの編集機能の中でもデフォルト以外に，viモー�
 
 ## コマンドモードと入力モード 
 
-[YouTuve: viのコマンドモードと入力モード](https://youtu.be/lc5NshyODjQ)
+[YouTube: viのコマンドモードと入力モード](https://youtu.be/lc5NshyODjQ)
 
 起動直後のviは，コマンドモードなので，
 文字を入力するためには，iなどのコマンドをもちいて入力モードに入る必要がある．
