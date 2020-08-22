@@ -43,6 +43,9 @@ WordとExcelの効率の悪さに苦しめられるくらいなら，いっそvi
 真の意味での働き方改革を行ってはいかが．
 
 ## 起動と終了方法 
+
+[YouTube: viの起動と保存終了](https://www.youtube.com/watch?v=mhB6BT-7bUk)
+
 ### ターミナルから起動 
 mate-terminalなどのshell窓から直接すばやく起動できる．
 
