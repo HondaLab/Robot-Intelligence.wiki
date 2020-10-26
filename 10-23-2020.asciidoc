@@ -1,0 +1,7 @@
+#4台+4台走行、楕円(8分)
+
+* ロボット台数：8台
+  
+* [10/23 2020　白いカメラ撮影ver](https://muroranit-my.sharepoint.com/:f:/g/personal/17024119_mmm_muroran-it_ac_jp/ElNpVYQB44hJtttXOr7f48cB7xJBvR6D2FqNxhxvPoFZcg?e=Fm6nXS)
+
+* [10/23 2020　360°カメラ撮影ver](https://muroranit-my.sharepoint.com/:f:/g/personal/17024119_mmm_muroran-it_ac_jp/EoIcwYx57hFEme2wvRTTipUBuJ8y5xlyTqPIx4HrTamr8g?e=jYL4dX)
