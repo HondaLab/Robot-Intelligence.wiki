@@ -1,0 +1,2 @@
+* ロボット台数：8台
+* [ 49.5cm 360°カメラ ](https://muroranit-my.sharepoint.com/:f:/g/personal/17024119_mmm_muroran-it_ac_jp/Enlmj79RSQ1MmQi3D7BUdbwBs18LrJh0xdH_U0IYw-6iZA?e=4EDgYt)
