@@ -178,7 +178,7 @@ if __name__=='__main__':
 
 同じファイル名socket1a.pyなのに内容が異なるファイルをを双方に配置すると、バグの元なので注意が必要である。
 
-## pollingもくじ
+## polling関連ページ
 
 * [pollingとは](https://github.com/HondaLab/polling/blob/master/README.md)
 * [wpaによるWi-Fi接続](https://github.com/HondaLab/Robot-Intelligence/wiki/wifi%E3%81%AE%E8%A8%AD%E5%AE%9A)
