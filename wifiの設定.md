@@ -23,7 +23,9 @@ wpa_supplicantがインストールされていない場合は下記の様にイ
 apt-get install wpasupplicant
 ```
 
-つぎに暗号化されたpassphraseを生成して、ファイルに保存する．
+つぎに
+## 暗号化されたpassphraseを生成して、
+ファイルに保存する．
 すでに/etc/wpa_supplicant.conファイルが存在していたら，ファイル名を別のものにする必要があるので注意する．
 ```
 cd /etc/wpa_supplicant
