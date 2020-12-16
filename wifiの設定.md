@@ -112,7 +112,7 @@ mask=255.255.255.0
 dns=8.8.8.8
 killall wpa_supplicant
 sleep 1
-wpa_supplicant -i $intf -c /opt/wpa_rock7.conf &
+wpa_supplicant -Dwext -i $intf -c /opt/wpa_supplicant.conf
 sleep 1
 ifconfig $intf $addr netmask $mask
 sleep 1
