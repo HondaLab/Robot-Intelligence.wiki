@@ -86,3 +86,14 @@ wlx2cb05d72a0a6  IEEE 802.11  ESSID:"xxxx"
           Rx invalid nwid:0  Rx invalid crypt:0  Rx invalid frag:0
           Tx excessive retries:2  Invalid misc:25676   Missed beacon:0
 ```
+## IPアドレスの設定
+ifconfigコマンドを用いて
+```
+ifconfig インターフェイス名 172.16.7.xxx netmask 255.255.255.0
+```
+172.16.7.xxxというプライベートIPアドレスを用いた例を示した．
+xxxの部分は各インターフェイス固有のアドレス(0 〜 255)を用いる．
+重複はできない．重複してアドレス番号が用いられた場合，そのネットワーク全体が停止する．
+
+netmask 255.255.255.0 は最後の8bitがホストアドレスで，それより上位の桁がネットワークアドレス
+であることを示す．
