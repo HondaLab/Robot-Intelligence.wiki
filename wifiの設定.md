@@ -60,19 +60,29 @@ pskは暗号化されている．
 ```
 killall wpa_supplicant
 ```
-wpa_supplicantを起動。使うインターフェイス名はwlan0の例。 wpa_passphraseコマンドでつくったwpa_supplicant.confファイルを指定する。
+
+
+## wpa_supplicantを起動する．
+
+使うインターフェイス名はwlan0の例を下記に示す．
+wpa_passphraseコマンドでつくったwpa_supplicant.confファイルを指定する。
 ```
 /sbin/wpa_supplicant -Dwext -iwlan0 -c/home/xxxx/wpa_supplicant.conf
 ```
-hostapd側でSuccessなどと/var/log/syslogに出たら成功
-/etc/network/interfaces 内で
-```
-auto wlan0
-    iface wlan0 inet static
-    wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
-```
-などと、wpa_supplicant.confを指定すれば、再起動してもwpa_supplicantが自動的にAPにアクセスする。
+インターフェイス名がwlan0ではないばあい，iwconfigコマンドなどでインターフェイス名を確認してそれをしていする．
+無線LANは"w"ではじまるインターフェイス名である．
+ちなみに有線LANは"e"ではじまるインターフェイス名である．
 
-
-端末からwpa_supplicantを実行する以外に、GUIアプリ、wicdでも接続可能である。
- 
+## 認証の確認
+iwconfigを実行してESSIDのところに下記のようにアクセスポイントのESSIDが表示されれば認証が成功している．
+```
+wlx2cb05d72a0a6  IEEE 802.11  ESSID:"xxxx"  
+          Mode:Managed  Frequency:2.462 GHz  Access Point: xx:xx:xx:xx:xx:xx   
+          Bit Rate=54 Mb/s   Tx-Power=20 dBm   
+          Retry short limit:7   RTS thr:off   Fragment thr:off
+          Encryption key:off
+          Power Management:off
+          Link Quality=59/70  Signal level=-51 dBm  
+          Rx invalid nwid:0  Rx invalid crypt:0  Rx invalid frag:0
+          Tx excessive retries:2  Invalid misc:25676   Missed beacon:0
+```
