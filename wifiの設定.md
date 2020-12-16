@@ -1,7 +1,7 @@
 ロボットと基地DebianPCは無線LANでつなぐ必要がある．
 無線LANの設定は
 
-  1. WPA2による認証
+  1. [[WPA2 |https://ja.wikipedia.org/wiki/Wi-Fi_Protected_Access]]による認証
   2. IPアドレス設定
 
 の２つが必要である．
@@ -15,9 +15,9 @@
 が必要となる．
 ロボットに固定IPアドレスを割り振って直接接続する場合は，3,4の設定は必要ないが，1,2の設定は最低限必要である．
 
-Wi-Fiは[[WPA2 |https://ja.wikipedia.org/wiki/Wi-Fi_Protected_Access]] で認証を行う．
 
-具体的には，wpa_supplicant というコマンドをつかう．
+# 具体的にWPA2認証を行うためには，#
+wpa_supplicant というコマンドをつかう．
 wpa_supplicantがインストールされていない場合は下記の様にインストールする必要がある．
 ```
 # apt-get install wpasupplicant
