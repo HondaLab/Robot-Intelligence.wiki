@@ -1,10 +1,7 @@
-Wi-Fi（無線LAN）はWPA2 https://ja.wikipedia.org/wiki/Wi-Fi_Protected_Access で認証する
+Wi-Fi（無線LAN）は[[WPA2 |https://ja.wikipedia.org/wiki/Wi-Fi_Protected_Access]] で認証を行う．
 
-
-WPA2方式の無線LANは、wpa_supplicantをつかって設定します。
-
-
-wpa_supplicantがインストールされていない場合、インストールする。
+具体的には，wpa_supplicant というコマンドをつかいます．
+wpa_supplicantがインストールされていない場合は下記の様にインストールする必要があります．
 ```
 # apt-get install wpasupplicant
 ```
