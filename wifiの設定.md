@@ -97,3 +97,28 @@ xxxの部分は各インターフェイス固有のアドレス(0 〜 255)を用
 
 netmask 255.255.255.0 は最後の8bitがホストアドレスで，それより上位の桁がネットワークアドレス
 であることを示す．
+
+## スクリプトを用いて実行する．
+上記一連のコマンドなどを，下記のようなスクリプトファイルを用意しておいて，
+それを実行するようにすれば，起動の度にWi-Fi認証やアドレス設定の手間が大幅に簡略化できる．
+
+```
+#!/usr/bin/sh
+intf=インターフェイス名
+addr=172.16.7.xxx
+router=172.16.7.yyy
+network=172.16.7.0/24
+mask=255.255.255.0
+dns=8.8.8.8
+killall wpa_supplicant
+sleep 1
+wpa_supplicant -i $intf -c /opt/wpa_rock7.conf &
+sleep 1
+ifconfig $intf $addr netmask $mask
+sleep 1
+route add -net $network $intf
+sleep 1
+route add default gw $router
+sleep 1
+echo "nameserver $dns" > /etc/resolv.conf
+```
