@@ -1,4 +1,4 @@
-ロボットと基地DebianPCは無線LANでつなぐ必要がある．
+ロボットと基地DebianPCは無線LANでつなぐ．
 無線LANの設定は
 
   1. [[WPA2 |https://ja.wikipedia.org/wiki/Wi-Fi_Protected_Access]]による認証
