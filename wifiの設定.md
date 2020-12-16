@@ -122,3 +122,16 @@ route add default gw $router
 sleep 1
 echo "nameserver $dns" > /etc/resolv.conf
 ```
+上記の例ではrouterの設定とDNSの設定も行っている．
+ローカルネットだけで運用する場合には，それらは必要なく，wpa_supplicantとifconfigに関する部分だけで十分である．
+
+上記のスクリプトをwpa.shというファイルに保存したとする．
+```
+su
+chmod u+x wpa.sh
+```
+とrootの実行パーミッションを付加しておけば，
+```
+./wpa.sh
+```
+と実行するだけで，一連のWi-Fi設定が自動的に実行される． 
