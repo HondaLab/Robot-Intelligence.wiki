@@ -1,4 +1,8 @@
+Wi-Fi（無線LAN）はWPA2 https://ja.wikipedia.org/wiki/Wi-Fi_Protected_Access で認証する
+
+
 WPA2方式の無線LANは、wpa_supplicantをつかって設定します。
+
 
 wpa_supplicantがインストールされていない場合、インストールする。
 ```
