@@ -52,10 +52,10 @@ network={
 ```
 pskは暗号化されている．
 #psk=PASSPHRASE
-の行は削除したほうが，セキュリティーは高くなる．
+の行はそのままでも認証に支障はないが，削除したほうが，セキュリティーは高くなる．
 
 ## wpa_supplicantは複数実行できない．
-過去に失敗したwpa_supplicantが残っている可能性があるので、killallする。
+過去に実行されたwpa_supplicantが残っている可能性があるので、killallする。
 
 ```
 killall wpa_supplicant
