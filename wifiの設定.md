@@ -16,18 +16,28 @@
 ロボットに固定IPアドレスを割り振って直接接続する場合は，3,4の設定は必要ないが，1,2の設定は最低限必要である．
 
 
-# 具体的にWPA2認証を行うためには，#
+## 具体的にWPA2認証を行うためには，
 wpa_supplicant というコマンドをつかう．
 wpa_supplicantがインストールされていない場合は下記の様にインストールする必要がある．
 ```
-# apt-get install wpasupplicant
+apt-get install wpasupplicant
 ```
-暗号化されたpassphraseを生成して、ファイルに追加。既存のssid, passphraseがあったら、重複しないように その内容を整理。
+
+つぎに暗号化されたpassphraseを生成して、ファイルに保存する．
+すでに/etc/wpa_supplicant.conファイルが存在していたら，ファイル名を別のものにする必要があるので注意する．
 ```
 cd /etc/wpa_supplicant
-wpa_passphrase ESSID PASSPHRASE >> wpa_supplicant.conf
+wpa_passphrase ESSID PASSPHRASE > wpa_supplicant.conf
 ```
-ESSIDとPASSPHRASEは、接続しようとする無線LANに対応したものを用いる。
+もちろん
+ESSIDとPASSPHRASEは、接続しようとする無線LANに対応したものを用いる．
+
+ちなみにESSIDを確認するには
+```
+iwlist インターフェイス名 scan | grep ESSID
+```
+を実行すれば，その場所でのWi-FiのESSIDを調べることができる．
+
 wpa_supplicant.conf の内容例は下記のような感じになる。
 ```
 ctrl_interface=/var/run/wpa_supplicant
@@ -38,7 +48,11 @@ network={
 	psk=abcdefg12345xxx----------------
 }
 ```
-pskは暗号化されている。
+pskは暗号化されている．
+#psk=PASSPHRASE
+の行は削除したほうが，セキュリティーは高くなる．
+
+## wpa_supplicantは複数実行できない．
 過去に失敗したwpa_supplicantが残っている可能性があるので、killallする。
 
 ```
