@@ -178,8 +178,16 @@ if __name__=='__main__':
 
 同じファイル名socket1a.pyなのに内容が異なるファイルをを双方に配置すると、バグの元なので注意が必要である。
 
+##もくじ
 
-##  参考
+* [Readme](https://github.com/HondaLab/polling/blob/master/README.md)
+* [wpaによるWi-Fi接続](https://github.com/HondaLab/Robot-Intelligence/wiki/wifi%E3%81%AE%E8%A8%AD%E5%AE%9A)
+* [Noblocking UDP](https://github.com/HondaLab/Robot-Intelligence/wiki/Python%E3%81%A7socket%E9%80%9A%E4%BF%A1%E3%81%99%E3%82%8B)
+* [リアルタイムにデータを可視化する](リアルタイムにデータを可視化する)
+* [Debian note](https://github.com/HondaLab/Robot-Intelligence/wiki/Debian-note)
+* [Python note](https://github.com/HondaLab/Robot-Intelligence/wiki/Python-note)
+
+##  参考URL
 
    *http://blog.amedama.jp/entry/2017/03/29/080000 (Nonblocking)
    *http://memo.saitodev.com/home/python_network_programing/#id3 (UDP)
