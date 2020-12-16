@@ -1,7 +1,20 @@
-Wi-Fi（無線LAN）は[[WPA2 |https://ja.wikipedia.org/wiki/Wi-Fi_Protected_Access]] で認証を行う．
+ロボットと基地DebianPCは無線LANでつなぐ必要がある．
+無線LANの設定は
+  1. WPA2による認証
+  2. IPアドレス設定
+の２つが必要である．
+スマホなどの無線LAN接続ではDHCPによる自動アドレス割当が行われるが，ここでは固定IPをコマンドで行う方法を示す．
 
-具体的には，wpa_supplicant というコマンドをつかいます．
-wpa_supplicantがインストールされていない場合は下記の様にインストールする必要があります．
+インターネットに接続する場合はこの他に
+  3. DNSの設定
+  4. routeの設定
+が必要となる．
+ロボットに固定IPアドレスを割り振って直接接続する場合は，3,4の設定は必要ないが，1,2の設定は最低限必要である．
+
+Wi-Fiは[[WPA2 |https://ja.wikipedia.org/wiki/Wi-Fi_Protected_Access]] で認証を行う．
+
+具体的には，wpa_supplicant というコマンドをつかう．
+wpa_supplicantがインストールされていない場合は下記の様にインストールする必要がある．
 ```
 # apt-get install wpasupplicant
 ```
