@@ -67,7 +67,7 @@ killall wpa_supplicant
 使うインターフェイス名が wlan0 の例を下記に示す．
 wpa_passphraseコマンドでつくったwpa_supplicant.confファイルを指定する。
 ```
-/sbin/wpa_supplicant -Dwext -iwlan0 -c/etc/wpa_supplicant/wpa_supplicant.conf
+/sbin/wpa_supplicant -B -iwlan0 -c/etc/wpa_supplicant/wpa_supplicant.conf
 ```
 インターフェイス名がwlan0ではない場合は，iwconfigコマンドなどでインターフェイス名を確認してそれを指定する．
 無線LANは"w"ではじまるインターフェイス名である．
@@ -112,7 +112,7 @@ mask=255.255.255.0
 dns=8.8.8.8
 killall wpa_supplicant
 sleep 1
-wpa_supplicant -Dwext -i $intf -c /etc/wpa_supplicant/wpa_supplicant.conf
+wpa_supplicant -B -i $intf -c /etc/wpa_supplicant/wpa_supplicant.conf
 sleep 1
 ifconfig $intf $addr netmask $mask
 sleep 1
