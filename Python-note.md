@@ -4,11 +4,12 @@
 また，ラズパイにつないだセンサー類を，I2Cインターフェイスを使ってアクセスしたり値を読み込んだりする方法も紹介します．
 
 * [[Pythonの基礎]]
+* [[ノンブロッキングsocket通信|Pythonでsocket通信する]]
+* [[python-ev3devでロボットをうごかす]]
+* [[Picameraの利用とOpenCV]]
+* [[tkinterでGUIアプリ]]
 * [[pigpioで超音波センサー]]
 * [[PWMでサーボモーター]]
 * [[リアルタイムキー入力]]
-* [[ノンブロッキングsocket通信|Pythonでsocket通信する]]
-* [[Picameraの利用とOpenCV]]
-* [[tkinterでGUIアプリ]]
 
 [[Home]]にもどる
