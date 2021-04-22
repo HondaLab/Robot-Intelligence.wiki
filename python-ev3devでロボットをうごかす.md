@@ -20,6 +20,7 @@ ev3devには python-ev3devというパッケージが含まれており、これ
 プログラミング言語Pythonの文法については，[[Pythonの基礎]]を参考にしてください．
 
 ## 世界いち単純な感覚運動写像アルゴリズム
+[[関数を定義する]]
 超音波センサーの値が300mm以下になったら１秒間方向転換するアルゴリズムを図に示します．
 ![](https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/usrun_1a.png)
 
