@@ -6,10 +6,11 @@ leds.set_color(ev3.Leds.LEFT,ev3.Leds.ORANGE,pct=1.0)
 ```
 pctの値は明るさを指定します．
 
-指定できる色の種類は，
+上の例ではORANGE色を指定しました．
+他にも，
 ```
-Leds.RED, Leds.GREEN, Leds.YELLOW, Leds.ORANGE, Leds.AMBER
+Leds.RED, Leds.GREEN, Leds.YELLOW, Leds.AMBER
 ```
-です．
+があります．
 
 [[python ev3devでロボットをうごかす]]にもどる
