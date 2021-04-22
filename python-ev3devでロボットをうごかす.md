@@ -19,6 +19,9 @@ ev3devには python-ev3devというパッケージが含まれており、これ
 複数入力 --> 複数出力ももちろん可能なので，感覚運動写像の可能性は無限に広がりそうです．
 プログラミング言語Pythonの文法については，[[Pythonの基礎]]を参考にしてください．
 
+## いちばん単純な感覚運動写像
+![](https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/usrun_1a.png)
+
 ## 実行例動画
 * [日本語をしゃべるEV3](https://youtu.be/Sowh-eHuF7Y)
 * [喋りかけると時刻を教える](https://youtu.be/5nhZ2Samfmc)
