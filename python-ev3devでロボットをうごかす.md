@@ -24,7 +24,9 @@ ev3devには python-ev3devというパッケージが含まれており、これ
 
 下記に，超音波センサーの値が300mm以下になったら１秒間方向転換するアルゴリズムを図に示します．
 [mLrun](関数を定義する)という関数を使っています．
+
 ![](https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/usrun_1b.png)
+
 mRrunという関数もmLrunという関数と同様に定義してみてください．
 
 ## 実行例動画
