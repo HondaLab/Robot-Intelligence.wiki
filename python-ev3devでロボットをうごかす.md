@@ -26,6 +26,10 @@ ev3devには python-ev3devというパッケージが含まれており、これ
 * [喋りかけると時刻を教える](https://youtu.be/5nhZ2Samfmc)
 
 ## 参考
-[[https://qiita.com/haneuma/items/a301186d832beee639d0]]
+ * [[https://qiita.com/haneuma/items/a301186d832beee639d0]]
+ * 公式マニュアル：[[https://media.readthedocs.org/pdf/python-ev3dev/latest/python-ev3dev.pdf]]
+ * EV3 Python :[[https://sites.google.com/site/ev3python/learn_ev3_python/]]
+ * ロボティクス入門ゼミ：[[http://yakushi.shinshu-u.ac.jp/robotics/?EV3]]
+
 
 [[LEGO robot note]]にもどる
