@@ -1,2 +1,1 @@
-# README
-![aaa](file:///home/goto/plot/ex1.png)
+/home/goto/plot/ex1.png
