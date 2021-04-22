@@ -1,1 +1,1 @@
-/home/goto/plot/ex1.png
+![ex1](https://user-images.githubusercontent.com/82633308/115696965-19ec2a00-a39e-11eb-88a4-a7470b41fcba.png)
