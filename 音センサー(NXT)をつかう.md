@@ -1,4 +1,4 @@
-Python-ev3dev で NXT SoundSensorを使うときには，下記コードのように用いなければ動作しない．
+Python-ev3dev で NXT SoundSensorを使うときには，下記コードのように用います．
 
 ```
 import ev3dev.ev3 as ev3
@@ -11,14 +11,10 @@ ss = ev3.SoundSensor(ev3.INPUT_1)
 
 print(ss.value())
 ```
-つまり，set_deviceでセンサータイプを教えてあげないといけないらしい．
-他のセンサーはset_sensorしなくても使えるので，バグらしい．
+つまり，set_deviceでセンサータイプを明示します．
+もちろん，INPUT_1の部分は音センサーをつないだインターフェイスに応じて書き換える必要があります．
 
-もちろん，INPUT_1の部分は音センサーをつないだインターフェイスに応じて書き換えてほしい．
-
-公式マニュアルには，すべてのEX3, NXTのセンサーが利用可能とあるが，
-どうやらバグなのか？
-下記のような普通の使い方ではエラーとなる．
+下記のようなset_deviceなしの使い方ではエラーとなるので，注意が必要です．
 
 ```
 ss=ev3.SoundSensor('in1')
