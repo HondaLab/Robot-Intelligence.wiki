@@ -11,4 +11,4 @@ leds.set_color(ev3.Leds.LEFT,ev3.Leds.ORANGE,pct=1.0)
 Leds.RED, Leds.GREEN, Leds.YELLOW, Leds.ORANGE, Leds.AMBER
 ```
 
-[[python ev3devでロボットを動かす]]にもどる
+[[python ev3devでロボットをうごかす]]にもどる
