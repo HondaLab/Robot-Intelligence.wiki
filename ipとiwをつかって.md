@@ -1,15 +1,27 @@
 ipとiwコマンドをつかってネットワークの設定をする．
 
+Debian10, Debian11では，インストール初期にifconfig, iwconfig こまんどがインストールされていない．
+
+iwconfigコマンドの代わりに
+```
+iw dev
+```
+を実行すると，ワイアレスインターフェイスの状態を表示できる．
+iwコマンドを用いるが，devオプションを付けないと，状態表示されないので注意する．
+
+ifconfigコマンドの代わりにipコマンドを用いる．
+下記にipコマンドを用いたインターフェイス設定スクリプトの例を示す．
+
 ```
 #!/usr/bin/sh
 intf=wlan0
-addr=172.16.7.113/255.255.255.0
-route=172.16.7.54
-dns=157.19.221.51
+addr=172.16.7.xxx/255.255.255.0
+route=172.16.7.yyy
+dns=zzz.zzz.zzz.zzz
 
 pkill wpa_supplicant
 sleep 1
-wpa_supplicant -B -i $intf -c /opt/wpa_rock7.conf
+wpa_supplicant -B -i $intf -c /opt/wpa_xxxxxx.conf
 sleep 1
 ip addr add $addr dev $intf
 sleep 1
@@ -18,3 +30,4 @@ sleep 1
 echo "nameserver $dns" > /etc/resolv.conf
 sleep 1
 ```
+xxx, yyyなどの部分は適宜変更する必要がある．
