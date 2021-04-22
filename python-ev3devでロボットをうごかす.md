@@ -1,8 +1,5 @@
-## LEGO EV3をpython-ev3devで動かす
-
-LEGO EV3用のDebian は ev3devである。
-ev3devには python-ev3devというパッケージが含まれており、それを使うと、
-モーターやセンサーを簡単に利用できる。
+ev3devには python-ev3devというパッケージが含まれており、これを使って
+モーターやセンサーを簡単に利用できます．
 
  * 公式マニュアル：[[https://media.readthedocs.org/pdf/python-ev3dev/latest/python-ev3dev.pdf]]
  * EV3 Python :[[https://sites.google.com/site/ev3python/learn_ev3_python/]]
@@ -22,7 +19,7 @@ ev3devには python-ev3devというパッケージが含まれており、それ
 
 ここに挙げた例だけでも，入力系が４種類と，出力系が３種類あります．
 単純に組み合わせただけでも，４ｘ３＝１２種類の，入力-->出力の組み合わせが考えられます．
-複数入力 --> 複数出力ももちろん可能なので，感覚運動写像の可能性は無限に広がりそうです．（もちろん無限ではありませんが）
+複数入力 --> 複数出力ももちろん可能なので，感覚運動写像の可能性は無限に広がりそうです．
 
 ## 実行例動画
 * [日本語をしゃべるEV3](https://youtu.be/Sowh-eHuF7Y)
