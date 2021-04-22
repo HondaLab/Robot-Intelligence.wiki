@@ -25,4 +25,4 @@ ss=ev3.SoundSensor('in1')
 print(ss.value())
 ```
 
-[[python ev3dev]]にもどる
+[[python ev3devでロボットをうごかす]]にもどる
