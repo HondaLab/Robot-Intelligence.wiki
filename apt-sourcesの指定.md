@@ -5,9 +5,15 @@ DebianやUbuntuなどでは，アプリケーションパッケージは，apt-g
 その場合には，dpkg -i コマンドを利用します．
 しかし，aptitude/apt-getを使うほうが圧倒的に手軽にアプリケーションのインストールやアップグレードができます．
 
-**sources.listファイルにアクセス先を指定する
+## sources.listファイルにアクセス先を指定する
 /etc/apt/sources.list というファイルの中に
-   
-   deb http://ftp.nara.wide.ad.jp/debian buster main contrib non-free
+ 
+```  
+deb http://ftp.nara.wide.ad.jp/debian buster main contrib non-free
+```
+という行を書き込む．
 
-という行を書き込む
+buster はDebian10を意味する．
+Debian11の場合は，ここをbullseyeにする．
+
+
