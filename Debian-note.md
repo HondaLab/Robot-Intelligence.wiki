@@ -1,9 +1,18 @@
+Debianというのは，Linuxディストリビューションのひとつで，Ubuntuなどの商用ディストリビューションの元にもなっている．
+オープンソースプロジェクトで運営されており，特定の企業などに左右されない反面，開発スピードがあまり速くないので，最新ハードウェア
+に追いつくのにすこし時間がかかるという欠点はある．
+
+しかしDebianプロジェクトでは，安定性と中立性が重視されており，ここではロボット知能の開発用OSとして用いる．
+さまざまなアーキテクチャに対してDebianあるいはDebianベースのOSが開発されている．
+Raspberry Pi用のRaspi OSなどが有名である．
+
+Debianをつかえば，ロボット本体も，開発用のノートPCも同様の環境を用意してシームレスに利用が可能になる．
+
 * [[viで翔ぶが如く編集する]]
 * [[wifiの設定]]
 * [[ipとiwをつかって]]
 * [[BBBのi2c speed]]
 * [[systemdでbootプロセス制御]]
-* [apt sources](https://github.com/HondaLab/Robot-Intelligence/wiki/apt-sources%E3%81%AE%E6%8C%87%E5%AE%9A)
 * [[apt sourcesの指定]]
 
 [[Home]]にもどる
