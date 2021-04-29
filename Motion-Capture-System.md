@@ -88,27 +88,27 @@ MCシステムは，各マーカーの位置を読み取ることができるの
 ## New marker set : ここが，鬼門です．  
 下記 A)-H)の８つの手順を順番に行う．
 
-###  A) Load Last ボタン ===
+###  A) Load Last ボタン 
 記録したデータがPostprocessに読み込まれる．
 
-###  B) Maker set 横の Newタブ ===
+###  B) Maker set 横の Newタブ 
 
-###  C) Name 入力 ===
+###  C) Name 入力 
 
-###  D) Maker set Type は，Template あるいは Prop.  ===
+###  D) Maker set Type は，Template あるいは Prop.  
 マーカー間隔が伸び縮みする可能性がある場合や，Linkを自由に作りたい場合Templateを選択． 
 いっぽう，マーカー間隔が一定で，ひとかたまりとして認識したい場合はPropを選択．
 Create ボタンを押しても入力窓は閉じないので，×ボタンで閉じる．
 
-###  E) Capture: を選び直す． ===
+###  E) Capture: を選び直す． 
 これを行わないと，Maker の名前入力ボックスが現れない場合がある．原因は謎．
 
-###  F) 右側のパネル内でマーカーの個数だけ名前を付ける ===
+###  F) 右側のパネル内でマーカーの個数だけ名前を付ける 
 
-###  G) Quick ID ===
+###  G) Quick ID 
 Quick ID をクリックすると，自動的に順番にマーカーをアイデンティファイできる． 
 
-###  H) Save capture ===
+###  H) Save capture
 File メニューから Save captureを選択して保存． 
 (この保存は必要ないかもしれない）
 
@@ -137,5 +137,3 @@ Create Template ボタンをクリックしてから，再度Save captureする�
   - レコード（赤丸ボタン）
   - File $\rightarrow$ Save Capture
   - Work Folder 内に保存されてtrcファイルにascii形式の3Dデータが保存される．
-
-
