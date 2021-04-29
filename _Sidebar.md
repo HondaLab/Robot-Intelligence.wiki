@@ -5,4 +5,4 @@
 * [[Raspi note]]
 * [[LEGO robot note]]
 * [[CAD-CAMとCNC]]
-* [[Motion-Capture-System]]
+* (Motion-Capture-System)[Motion Capture System]
