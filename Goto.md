@@ -19,3 +19,7 @@ E: http://ftp.nara.wide.ad.jp/debian/pool/main/p/python3-defaults/libpython3-dev
 ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー  
 
 次にmatplotlibを使用したプログラムを紹介する  
+![Screenshot from 2021-05-06 18-48-39](https://user-images.githubusercontent.com/82633308/117278590-db756580-ae9b-11eb-9e81-30616ab95691.png)  
+このプログラムで読み込まれているdatファイルにはモータの出力とそれに対するロボットの速度が保存されている  
+そして、読み込んだデータをグラフにプロットし、104.pngとして保存する  
+ざっくり説明するとこのような流れである。
