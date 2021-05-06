@@ -2,7 +2,7 @@
 ![ex1](https://user-images.githubusercontent.com/82633308/115696965-19ec2a00-a39e-11eb-88a4-a7470b41fcba.png)
 
 4月28日に行った走行実験の結果を以下のグラフにまとめた
-
+![104](https://user-images.githubusercontent.com/82633308/117277472-e1b71200-ae9a-11eb-9183-66bc2699dee3.png)
 
 このグラフは横軸がモータの出力、縦軸がそのモータの出力に対するロボットの速度である。
 また、このグラフを出力するにあたってmatplotlibを利用した。
