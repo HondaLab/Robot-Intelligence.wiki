@@ -7,11 +7,12 @@
 また、このグラフを出力するにあたってmatplotlibを利用した。
 
 以下はmatplotlibのインストールの仕方である
-ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
 まず端末を開き下記のように入力する
 apt-get install python3-pip -y　　　・・・(1)
 
-E: http://ftp.nara.wide.ad.jp/debian/pool/main/p/python3-defaults/libpython3-dev_3.9.2-2_amd64.deb の取得に失敗しました
+E: http://ftp.nara.wide.ad.jp/debian/pool/main/p/python3-defaults/libp
+ython3-dev_3.9.2-2_amd64.deb の取得に失敗しました
 このようなメッセージが出た場合はアップデートを行う
 →apt-get update
 そして再度(1)を行う
@@ -19,4 +20,4 @@ E: http://ftp.nara.wide.ad.jp/debian/pool/main/p/python3-defaults/libpython3-dev
 その後pip3 install matplotlibと端末で打つ
 これでインストールは完了
 最後にimport matplotlibと打つ
-ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
