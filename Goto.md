@@ -9,11 +9,13 @@
 以下はmatplotlibのインストールの仕方である
 
 ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
 まず端末を開き下記のように入力する
 apt-get install python3-pip -y　　　・・・(1)
 
 E: http://ftp.nara.wide.ad.jp/debian/pool/main/p/python3-defaults/libp
 ython3-dev_3.9.2-2_amd64.deb の取得に失敗しました
+
 このようなメッセージが出た場合はアップデートを行う
 →apt-get update
 そして再度(1)を行う
