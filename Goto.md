@@ -11,6 +11,7 @@
 ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
 
 まず端末を開き下記のように入力する
+
 apt-get install python3-pip -y　　　・・・(1)
 
 E: http://ftp.nara.wide.ad.jp/debian/pool/main/p/python3-defaults/libp
