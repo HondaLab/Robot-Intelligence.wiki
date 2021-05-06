@@ -17,3 +17,5 @@ E: http://ftp.nara.wide.ad.jp/debian/pool/main/p/python3-defaults/libpython3-dev
 これでインストールは完了  
 最後にimport matplotlibと打つ  
 ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー  
+
+次にmatplotlibを使用したプログラムを紹介する  
