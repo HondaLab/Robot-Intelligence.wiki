@@ -7,6 +7,7 @@
 また、このグラフを出力するにあたってmatplotlibを利用した。
 
 以下はmatplotlibのインストールの仕方である
+ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
 まず端末を開き下記のように入力する
 apt-get install python3-pip -y　　　・・・(1)
 
@@ -16,4 +17,6 @@ E: http://ftp.nara.wide.ad.jp/debian/pool/main/p/python3-defaults/libpython3-dev
 そして再度(1)を行う
 
 その後pip3 install matplotlibと端末で打つ
+これでインストールは完了
 最後にimport matplotlibと打つ
+ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
