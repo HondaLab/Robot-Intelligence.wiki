@@ -1,0 +1,1 @@
+/home/anezaki/jikken/20210420_motor.png
