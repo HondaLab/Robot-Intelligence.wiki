@@ -1,5 +1,9 @@
 ## SSR101_trace ##  
 
+![ssr101_1](https://user-images.githubusercontent.com/82631776/117752974-ae85d180-b252-11eb-836f-86a03e8f4092.png)
+![ssr101_2](https://user-images.githubusercontent.com/82631776/117752975-af1e6800-b252-11eb-9950-8930a6ea2236.png)
+![ssr101_3](https://user-images.githubusercontent.com/82631776/117752977-afb6fe80-b252-11eb-88cd-1aef32445bf3.png)
+
 ![ssr101_100per](https://user-images.githubusercontent.com/82631776/117747891-f9e7b200-b249-11eb-8906-7849e581a7a1.png)
 
 ![ssr101_90per](https://user-images.githubusercontent.com/82631776/117747884-f8b68500-b249-11eb-9411-a2c8bb0b3fe0.png)
