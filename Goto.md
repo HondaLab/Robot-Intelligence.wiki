@@ -31,6 +31,6 @@ E: http://ftp.nara.wide.ad.jp/debian/pool/main/p/python3-defaults/libpython3-dev
 ![103_3_XY](https://user-images.githubusercontent.com/82633308/117752847-754d6180-b252-11eb-9577-839c08a372b8.png)
 ![104_1_XY](https://user-images.githubusercontent.com/82633308/117752862-7d0d0600-b252-11eb-83f6-f1a00e2b8351.png)
 ![104_2_XY](https://user-images.githubusercontent.com/82633308/117752863-7da59c80-b252-11eb-9b3a-34416cc8878c.png)
-![104_3_XY](https://user-images.githubusercontent.com/82633308/117752864-7e3e3300-b252-11eb-91b7-3cfde5e060f3.png)
-
+![104_3_XY](https://user-images.githubusercontent.com/82633308/117752864-7e3e3300-b252-11eb-91b7-3cfde5e060f3.png)　　
+このグラフを見る限り、ほぼ真っすぐ進んでいると考えていいだろう。ただ、3号車の出力100%だけ少し膨らんでいるように感じる。
 
