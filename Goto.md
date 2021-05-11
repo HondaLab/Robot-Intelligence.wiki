@@ -25,9 +25,12 @@ E: http://ftp.nara.wide.ad.jp/debian/pool/main/p/python3-defaults/libpython3-dev
 ざっくり説明するとこのような流れである。
 
 3,4号車のx,y座標の軌跡をグラフにまとめた。　　
-![103_1_XY](https://user-images.githubusercontent.com/82633308/117752288-7762f080-b251-11eb-84a4-9a5e4d0b0c53.png)
-![103_2_XY](https://user-images.githubusercontent.com/82633308/117752291-792cb400-b251-11eb-82ae-55907275bea8.png)
-![103_3_XY](https://user-images.githubusercontent.com/82633308/117752297-7af67780-b251-11eb-9e60-736524cd3dc3.png)
-![104_1_XY](https://user-images.githubusercontent.com/82633308/117752314-821d8580-b251-11eb-95aa-de2daf99fe7a.png)
-![104_2_XY](https://user-images.githubusercontent.com/82633308/117752317-83e74900-b251-11eb-8504-50586ce00272.png)
-![104_3_XY](https://user-images.githubusercontent.com/82633308/117752319-85187600-b251-11eb-8730-a66d23aad83f.png)
+
+![103_1_XY](https://user-images.githubusercontent.com/82633308/117752839-741c3480-b252-11eb-9fdb-c6a184d5df08.png)
+![103_2_XY](https://user-images.githubusercontent.com/82633308/117752846-74b4cb00-b252-11eb-8a02-f655ce3b28a3.png)
+![103_3_XY](https://user-images.githubusercontent.com/82633308/117752847-754d6180-b252-11eb-9577-839c08a372b8.png)
+![104_1_XY](https://user-images.githubusercontent.com/82633308/117752862-7d0d0600-b252-11eb-83f6-f1a00e2b8351.png)
+![104_2_XY](https://user-images.githubusercontent.com/82633308/117752863-7da59c80-b252-11eb-9b3a-34416cc8878c.png)
+![104_3_XY](https://user-images.githubusercontent.com/82633308/117752864-7e3e3300-b252-11eb-91b7-3cfde5e060f3.png)
+
+
