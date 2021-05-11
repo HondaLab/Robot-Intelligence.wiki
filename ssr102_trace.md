@@ -2,6 +2,7 @@
 
 ![ssr102_3](https://user-images.githubusercontent.com/82631776/117752298-7b8f0e00-b251-11eb-8e04-4fb78d03ae41.png)
 ![ssr102_2](https://user-images.githubusercontent.com/82631776/117752300-7c27a480-b251-11eb-9f0d-5d3ddec15a21.png)
+![ssr102_1](https://user-images.githubusercontent.com/82631776/117752485-cf015c00-b251-11eb-9d2b-6506a6e63a4c.png)
 
 
 ![ssr102_100per](https://user-images.githubusercontent.com/82631776/117749710-2ea93880-b24d-11eb-9145-131bef37a9e3.png)
