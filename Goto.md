@@ -25,3 +25,9 @@ E: http://ftp.nara.wide.ad.jp/debian/pool/main/p/python3-defaults/libpython3-dev
 ざっくり説明するとこのような流れである。
 
 3,4号車のx,y座標の軌跡をグラフにまとめた。　　
+![103_1_XY](https://user-images.githubusercontent.com/82633308/117752288-7762f080-b251-11eb-84a4-9a5e4d0b0c53.png)
+![103_2_XY](https://user-images.githubusercontent.com/82633308/117752291-792cb400-b251-11eb-82ae-55907275bea8.png)
+![103_3_XY](https://user-images.githubusercontent.com/82633308/117752297-7af67780-b251-11eb-9e60-736524cd3dc3.png)
+![104_1_XY](https://user-images.githubusercontent.com/82633308/117752314-821d8580-b251-11eb-95aa-de2daf99fe7a.png)
+![104_2_XY](https://user-images.githubusercontent.com/82633308/117752317-83e74900-b251-11eb-8504-50586ce00272.png)
+![104_3_XY](https://user-images.githubusercontent.com/82633308/117752319-85187600-b251-11eb-8730-a66d23aad83f.png)
