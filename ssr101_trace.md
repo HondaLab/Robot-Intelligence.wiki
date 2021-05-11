@@ -1,5 +1,18 @@
 ## SSR101_trace ##  
 
+| 出力(%)| 秒速(mm/s) |
+| ---| ---  |
+| 10 | 34 |
+| 20| 73 |
+| 30 | 108 |
+| 40 | 172 |
+| 50 | 211|
+| 60 | 271|
+| 70 | 321|
+| 80 | 378|
+| 90 | 426|
+| 100 | 486 |
+
 ![ssr101_1](https://user-images.githubusercontent.com/82631776/117752974-ae85d180-b252-11eb-836f-86a03e8f4092.png)
 ![ssr101_2](https://user-images.githubusercontent.com/82631776/117752975-af1e6800-b252-11eb-9950-8930a6ea2236.png)
 ![ssr101_3](https://user-images.githubusercontent.com/82631776/117752977-afb6fe80-b252-11eb-88cd-1aef32445bf3.png)
