@@ -32,5 +32,5 @@ E: http://ftp.nara.wide.ad.jp/debian/pool/main/p/python3-defaults/libpython3-dev
 ![104_1_XY](https://user-images.githubusercontent.com/82633308/117752862-7d0d0600-b252-11eb-83f6-f1a00e2b8351.png)
 ![104_2_XY](https://user-images.githubusercontent.com/82633308/117752863-7da59c80-b252-11eb-9b3a-34416cc8878c.png)
 ![104_3_XY](https://user-images.githubusercontent.com/82633308/117752864-7e3e3300-b252-11eb-91b7-3cfde5e060f3.png)　　
-
+`/home/goto/101/kyokuritu.py`
 
