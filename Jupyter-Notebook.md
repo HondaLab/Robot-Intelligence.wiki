@@ -3,6 +3,12 @@ http://IPアドレス:8888をブラウザでアクセスすると，Jupyter Note
 その後，たとえばSpeak1.ipynbをクリックすると，下記のようなPythonの編集環境が表示されます．
 ![speak](https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/Speak1.png)
 
+## プログラムのコピーから編集を開始する
+プログラムをゼロから入力してもよいですが，サンプルプログラムのコピーから編集を開始するのもよいでしょう．
+必ずコピー，つまり自分用のヴァージョンを編集してください．つまり元のサンプルプログラムは残しておきます．
+
+[File]-->[Make Copy]
+を実行します．
 
 
 ## コントロールアイコン
