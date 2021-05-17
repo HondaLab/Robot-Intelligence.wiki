@@ -19,4 +19,4 @@ sp.speak('Kotoshi Mo. Yoroshiku. Oneegai. Itashi Masu').wait()
 .wait()をつけないと，喋りおわる前に次の処理に移ってしまいます．
 これをつけると，喋り終わるまで待ってから，次の処理に移るので，エラーなどが起こりません．
 
-[[python ev3devでロボットをうごかす]]にもどる
+[[Pythonプログラムでロボットをうごかす]]にもどる
