@@ -1,7 +1,7 @@
 http://IPアドレス:8888をブラウザでアクセスすると，Jupyter NotebookのHomeが表示されます．
 
 その後，たとえばSpeak1.ipynbをクリックすると，下記のようなPythonの編集環境が表示されます．
-![speak](https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/Speak2a.png)
+![speak](https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/Speak1a.png)
 
 ## コントロールアイコン
 上の図の赤枠で囲った部分にコントロールアイコンが並んでいます．
