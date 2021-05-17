@@ -28,7 +28,7 @@ sshでLEGOロボットに直接ログインしてPythonプログラムを実行�
 http:10.42.0.3:8888
 をアクセスすると，下記のようなJupyter NotebookのHome画面が表示されます．
 ![Jupyter Notebook](https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/Jupyter1a.png)
-[[Jupyter Notebook]]
+[[Jupyter Notebook]]をより詳しく．
 
 ## 世界いち単純な感覚運動写像アルゴリズム
 複雑な処理は[関数を定義](関数を定義する)して，ひとまとめのシンボルにすると，アルゴリズムの見通しがよくなります．
