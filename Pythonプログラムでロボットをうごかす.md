@@ -21,6 +21,7 @@ ev3devには python-ev3devというパッケージが含まれており、これ
 
 ## Jupyter Notebook
 http:10.42.0.3:8888
+![Jupyter Notebook](https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/Jupyter1a.png)
 
 
 ## 世界いち単純な感覚運動写像アルゴリズム
