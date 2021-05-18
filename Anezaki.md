@@ -10,9 +10,9 @@ R棟3Fの廊下で，モーターの出力テスト．
 
 横軸は，モーターの出力，縦軸は直線距離である．
 
-### 20210511
+### モーションキャプチャでモーターの出力と、軌道を計測した。（20210511）
+モーターの補正を行うため、より正確な移動距離や速度を調べた。
 下記の各号車の軌道をグラフにした。
-これらは、モーションキャプチャで測定した。
 
 [ssr101](https://github.com/HondaLab/Robot-Intelligence/wiki/ssr101_trace)
 　[ssr102](https://github.com/HondaLab/Robot-Intelligence/wiki/ssr102_trace)
