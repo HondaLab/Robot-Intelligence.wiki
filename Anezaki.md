@@ -11,6 +11,7 @@ R棟3Fの廊下で，モーターの出力テスト．
 横軸は，モーターの出力，縦軸は直線距離である．
 
 ### 20210511
+下記の各号車の軌道をグラフにした。
 
 [ssr101](https://github.com/HondaLab/Robot-Intelligence/wiki/ssr101_trace)
 [ssr102](https://github.com/HondaLab/Robot-Intelligence/wiki/ssr102_trace)
