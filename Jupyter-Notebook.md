@@ -14,7 +14,7 @@ http://IPアドレス:8888をブラウザでアクセスすると，Jupyter Note
 Copyは複数作成できますが，Lego EV3のコンピューターはそれほど能力が高くないので，いくつも編集環境を実行すると
 動作が非常に緩慢になります．
 下記のように，Close & Haltを実行して，編集環境を１つにしておくほうが賢明でしょう．
-
+![CloseHalt](https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/CloseHalt.png)
 
 ## コントロールアイコン
 ![speak](https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/Speak2a.png)
