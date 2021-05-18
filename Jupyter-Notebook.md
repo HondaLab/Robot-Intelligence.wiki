@@ -7,8 +7,9 @@ http://IPアドレス:8888をブラウザでアクセスすると，Jupyter Note
 プログラムをゼロから入力してもよいですが，サンプルプログラムのコピーから編集を開始するのもよいでしょう．
 必ずコピー，つまり自分用のヴァージョンを編集してください．つまり元のサンプルプログラムは残しておきます．
 
-[File]-->[Make Copy]
+[File]-->[Make a Copy]
 を実行します．
+![Make a Copy](https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/MakeCopy1.png)
 
 
 ## コントロールアイコン
