@@ -23,8 +23,13 @@ R棟3Fの廊下で，モーターの出力テスト．
 　[ssr108](https://github.com/HondaLab/Robot-Intelligence/wiki/ssr108)
 
 ### (20210518)
-210511.py 
-変更点
+210511.py を用いる
+
+プログラムの変更点：
 メインルーチンでやってる
 143行目のcv2.waitkeyを書いて
 cv2.imshowを使う
+
+設定：
+研究室、昼間、蛍光灯をつける。
+h=174色相(max179)　s=138彩度(max255)　v=144明度(max255)
