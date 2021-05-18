@@ -21,3 +21,10 @@ R棟3Fの廊下で，モーターの出力テスト．
 　[ssr104](https://github.com/HondaLab/Robot-Intelligence/wiki/ssr104_trace)
 　[ssr107](https://github.com/HondaLab/Robot-Intelligence/wiki/ssr107_trace)
 　[ssr108](https://github.com/HondaLab/Robot-Intelligence/wiki/ssr108)
+
+### (20210518)
+210511.py 
+変更点
+メインルーチンでやってる
+143行目のcv2.waitkeyを書いて
+cv2.imshowを使う
