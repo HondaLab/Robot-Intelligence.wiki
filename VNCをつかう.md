@@ -7,5 +7,5 @@ Raspbian(Raspi OS) にはデフォルトで vncサーバー(realvnc-vnc-server)�
 パソコン側には Viewer ([Real VNC (Viewer)](https://www.realvnc.com/en/connect/download/viewer/) )
 をインストールする．
 
-パソコン側で Real VNCを起動し，ロボットのアドレスを入力する．
+## パソコン側で Real VNCを起動し，ロボットのアドレスを入力する．
 ![vnc url](https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/vnc_url.png)
