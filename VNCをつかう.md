@@ -13,6 +13,13 @@ Raspbian(Raspi OS) にはデフォルトで vncサーバー(realvnc-vnc-server)�
 ### Username と Password を入力
 <img src="https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/vnc_login.png" width=400px>
 
-LEGOの ev3-devの場合，初期値としてそれぞれ robotとmakerになっている．
+Passwordはデフォルトでは画面上に表示されないようになっています．
+セキュリティー上はこのほうが好ましいですが，入力されたPasswordを確認したい場合には，右側の目玉アイコンをクリックすると
+Passwordを表示することもできます．
 
+
+### デスクトップにロボット側のデスクトプが表示される
 <img src="https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/vnc_screen.png" width=600px>
+
+このときパソコン側のデスクトップ解像度が，ロボット側のデスクトップ解像度よりも低いと，全体が表示できず，非常に使いづらい状態に
+なるので注意が必要です．
