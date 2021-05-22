@@ -11,5 +11,6 @@ Raspbian(Raspi OS) にはデフォルトで vncサーバー(realvnc-vnc-server)�
 <img src="https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/vnc_url.png" width=600px>
 
 ### Username と Password を入力
-<img src="https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/vnc_login.png" width=600px>
+<img src="https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/vnc_login.png" width=400px>
+
 LEGOの ev3-devの場合，初期値としてそれぞれ robotとmakerになっている．
