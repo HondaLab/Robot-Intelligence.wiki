@@ -9,3 +9,7 @@ Raspbian(Raspi OS) にはデフォルトで vncサーバー(realvnc-vnc-server)�
 
 ### パソコン側で Real VNCを起動し，ロボットのアドレスを入力する．
 <img src="https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/vnc_url.png" width=600px>
+
+### USERID と PASSWDを入力
+<img src="https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/vnc_login.png" width=600px>
+LEGOの ev3-devの場合，初期値としてidがrobot， pwがmakerになっている．
