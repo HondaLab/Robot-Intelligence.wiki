@@ -5,7 +5,7 @@
 
 * [[Pythonの基礎]]
 * [[ノンブロッキングsocket通信|Pythonでsocket通信する]]
-* [[python-ev3devでロボットをうごかす]]
+* [[Pythonプログラムでロボットをうごかす]]
 * [リアルタイムにデータ可視化](https://github.com/HondaLab/polling/wiki/%E3%83%AA%E3%82%A2%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%A0%E3%81%AB%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E5%8F%AF%E8%A6%96%E5%8C%96%E3%81%99%E3%82%8B)
 * [[Picameraの利用とOpenCV]]
 * [[tkinterでGUIアプリ]]
