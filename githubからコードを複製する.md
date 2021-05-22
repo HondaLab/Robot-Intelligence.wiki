@@ -1,4 +1,4 @@
-subversion(svn) を使うと，github のサブディレクトリごと複製できる．
+### subversion(svn) を使うと，github のサブディレクトリごと複製できる．
 
 githubでは，本来 git clone を使う．
 しかし，巨大なレポジトリになると，全部をcloneしないで，ファイルや，ディレクトリごとに複製したくなる．
@@ -8,7 +8,7 @@ githubでは，本来 git clone を使う．
 githubを開くとブラウザのURLが表示されるので，"tree"の部分を "branches"に書き換えて指定すると，そのディレクトリだけが
 カレントディレクトリに複製される．
 
-==== subversionのインストール ====
+### subversionのインストール 
 subversionがない場合にはインストールする．
 
   # aptitude install subversion
