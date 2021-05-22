@@ -8,5 +8,4 @@ Raspbian(Raspi OS) にはデフォルトで vncサーバー(realvnc-vnc-server)�
 をインストールする．
 
 # パソコン側で Real VNCを起動し，ロボットのアドレスを入力する．
-![vnc url](https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/vnc_url.png)
-<img src="https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/vnc_url.png" width=400px>
+<img src="https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/vnc_url.png" width=600px>
