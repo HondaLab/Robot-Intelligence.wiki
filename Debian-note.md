@@ -17,7 +17,7 @@ Debianをつかえば，ロボット本体も，開発用のノートPCも同様
 * [[systemdでbootプロセス制御]]
 * [[apt sourcesの指定]]
 * [[viで翔ぶが如く編集する]]
-* [[githubからコードを複製する]]
+* [[githubのつかいかた]]
 * [[BBBのi2c speed]]
 
 [[Home]]にもどる
