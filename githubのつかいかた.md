@@ -1,4 +1,7 @@
-[gitのつかいかた](https://qiita.com/gold-kou/items/7f6a3b46e2781b0dd4a0)
+
+gitとは？また，その使い方についてはネット検索するとたくさん出てきます．
+たとえば，
+[いまさらgit](https://qiita.com/gold-kou/items/7f6a3b46e2781b0dd4a0)などわかりやすいと思います．
 
 ## wget, svn を使うと，github のファイル，サブディレクトリごと複製できる．
 
