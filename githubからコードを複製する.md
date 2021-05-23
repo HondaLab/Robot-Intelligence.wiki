@@ -1,3 +1,5 @@
+[gitのつかいかた](https://qiita.com/gold-kou/items/7f6a3b46e2781b0dd4a0)
+
 ### subversion(svn) を使うと，github のサブディレクトリごと複製できる．
 
 githubにはコードのアップロードをサポートするインターフェイスは存在するが，コードの複製(ダウンロード)はgit cloneをつかう
