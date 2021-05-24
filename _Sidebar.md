@@ -1,9 +1,17 @@
 > [[知能とは？（構成論的科学として）]]
+
 > [[反応行動のための知能]]
- * [[行動のための知能]]
+*[[行動のための知能]]
+
+
 > [[Debian note]]
+
 > [[Python note]]
+
 > [[Raspi note]]
+
 > [[LEGO robot note]]
+
 > [[CAD-CAMとCNC]]
+
 > [Motion Capture System](Motion-Capture-System)
