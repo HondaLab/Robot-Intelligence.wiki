@@ -13,4 +13,4 @@ Leds.RED, Leds.GREEN, Leds.YELLOW, Leds.AMBER
 ```
 があります．
 
-[[Pythonプログラムでロボットをうごかす]]にもどる
+[[PythonでLEGOロボットをうごかす]]にもどる
