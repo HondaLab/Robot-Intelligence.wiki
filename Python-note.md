@@ -10,7 +10,7 @@
 * [[Picameraの利用とOpenCV]]
 * [[tkinterでGUIアプリ]]
 * [[pigpioで超音波センサー]]
-* [[PWMでサーボモーター]]
+* [PWMでサーボモーター](https://github.com/HondaLab/Robot-Intelligence/blob/master/modules/motor.py)
 * [リアルタイムキー入力](https://github.com/HondaLab/Robot-Intelligence/blob/master/modules/keyin.py)
 
 [[Home]]にもどる
