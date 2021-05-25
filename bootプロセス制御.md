@@ -1,3 +1,6 @@
+## /etc/rc.localで
+
+## systemdで
 Debian stretch以降は起動プロセスをsystemdで扱うようになりました．
 設定は /etc/systemd/system, /lib/systemd/systemの中のserviceファイルに書かれています．
 
