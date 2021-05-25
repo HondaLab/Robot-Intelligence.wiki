@@ -3,6 +3,9 @@ DebianPCやラズパイのboot時に，特定の処理を自動的に実行し�
 たとえば，wifiへの接続など．
 
 # /etc/rc.localで
+古いやり方ですが，もっとも簡単な方法は，/etc/rc.localに必要な処理を記述する方法です．
+ただし，strech以降はインストール直後は有効になていません．
+systemctlを使って，rc-local serviceを有効にする必要があります．
 
 /etc/rc.localにboot時に行いたい処理を書き込みます．
 その後，
