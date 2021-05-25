@@ -9,7 +9,7 @@
 > [[Debian note]]
   * [[wifiの設定]]
   * [[ipとiwをつかって]]
-  * [[systemdでbootプロセス制御]]
+  * [[bootプロセス制御]]
   * [[apt sourcesの指定]]
   * [[viで翔ぶが如く編集する]]
   * [[githubのつかいかた]]
