@@ -15,7 +15,7 @@ DebianPCやラズパイのboot時に，特定の処理を自動的に実行し�
 なので注意が必要です．
 
 
-# systemdで
+# systemdのつかいかた
 Debian stretch以降は起動プロセスをsystemdで扱うようになりました．
 設定は /etc/systemd/system, /lib/systemd/systemの中のserviceファイルに書かれています．
 
