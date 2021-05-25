@@ -1,6 +1,22 @@
-## /etc/rc.localで
+DebianPCやラズパイのboot時に，特定の処理を自動的に実行したい場合が
+あります．
+たとえば，wifiへの接続など．
 
-## systemdで
+# /etc/rc.localで
+
+/etc/rc.localにboot時に行いたい処理を書き込みます．
+その後，
+
+'''
+# chmod u+x /etc/rc.local
+# systemctl start rc-local
+'''
+
+ファイル名はrc.localですが，systemctlのservice名はrc-local
+なので注意が必要です．
+
+
+# systemdで
 Debian stretch以降は起動プロセスをsystemdで扱うようになりました．
 設定は /etc/systemd/system, /lib/systemd/systemの中のserviceファイルに書かれています．
 
