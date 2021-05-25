@@ -7,6 +7,7 @@
 
 
 > [[Debian note]]
+  * [[wifiの設定]]
 
 > [[Python note]]
 
