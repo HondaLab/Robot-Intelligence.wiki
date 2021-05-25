@@ -3,7 +3,7 @@
 ### [[反応行動のための知能]]
   * [[行動のための知能]]
   * [[感覚運動写像]]
-  * [[研究2021]]
+  * [[ニューラルネットワーク]]
 
 
 > [[Debian note]]
@@ -24,3 +24,5 @@
 > [[CAD-CAMとCNC]]
 
 > [Motion Capture System](Motion-Capture-System)
+
+### [[研究2021]]
