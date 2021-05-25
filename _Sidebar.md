@@ -24,8 +24,6 @@
 * [[usbネットでログイン]]
 * [[wifi設定]]
 * [[Pythonプログラムでロボットをうごかす]]
-* [ベースモデル組み立て説明](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-driving-base-79bebfc16bd491186ea9c9069842155e.pdf)
-* [Bulding-tutorial](http://robotsquare.com/category/tutorials/ev3-building-tutorials/) by Laurens Valk 
 
 > [[CAD-CAMとCNC]]
 
