@@ -6,11 +6,10 @@ DebianPCやラズパイのboot時に，特定の処理を自動的に実行し�
 
 /etc/rc.localにboot時に行いたい処理を書き込みます．
 その後，
-
-'''
+```
 # chmod u+x /etc/rc.local
 # systemctl start rc-local
-'''
+```
 
 ファイル名はrc.localですが，systemctlのservice名はrc-local
 なので注意が必要です．
