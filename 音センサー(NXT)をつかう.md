@@ -21,4 +21,4 @@ ss=ev3.SoundSensor('in1')
 print(ss.value())
 ```
 
-[[Pythonプログラムでロボットをうごかす]]にもどる
+[[PythonでLEGOロボットをうごかす]]にもどる
