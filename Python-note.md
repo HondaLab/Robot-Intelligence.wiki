@@ -11,6 +11,6 @@
 * [[tkinterでGUIアプリ]]
 * [[pigpioで超音波センサー]]
 * [[PWMでサーボモーター]]
-* [[リアルタイムキー入力]]
+* [リアルタイムキー入力](https://github.com/HondaLab/Robot-Intelligence/blob/master/modules/keyin.py)
 
 [[Home]]にもどる
