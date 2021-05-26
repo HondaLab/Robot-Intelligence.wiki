@@ -4,10 +4,10 @@ Python-ev3dev で NXT SoundSensorを使うときには，下記コードのよ�
 import ev3dev.ev3 as ev3
 import time
 
-p = ev3.LegoPort(ev3.INPUT_1)
+p = ev3.LegoPort('in4')
 p.set_device = 'lego-nxt-sound'
 time.sleep(1)
-ss = ev3.SoundSensor(ev3.INPUT_1)
+ss = ev3.SoundSensor('in4')
 
 print(ss.value())
 ```
@@ -17,7 +17,7 @@ print(ss.value())
 下記のようなset_deviceなしの使い方ではエラーとなるので，注意が必要です．
 
 ```
-ss=ev3.SoundSensor('in1')
+ss=ev3.SoundSensor('in4')
 print(ss.value())
 ```
 
