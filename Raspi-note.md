@@ -1,5 +1,6 @@
 * [[Raspbianのインストール]]
 * [[VNCをつかう]]
+* [[Raspbianのデスクトップを変更する]]
 * [[pigpioでGPIO]]
 * [[i2cの利用]]
 * [[pwmの利用]]
