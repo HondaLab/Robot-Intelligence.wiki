@@ -4,7 +4,7 @@ zelkovaのOSがDebian 10の場合は外部アンテナをUSBに挿さなけれ�
 Debian 11の場合は内蔵無線LANを認識できます．\
 fm系PCは内蔵無線LAN認識されるので問題ありません．\
 以下の手順通りに設定すれば，問題なく接続可能だと思います．\
-まずは，自宅ネットワークのSSIDとパスワードを確認してください．\
+まずは，自宅ネットワークのSSIDとパスワードを確認してください．
 
 ## NetworkManagerを起動する方法
 １番簡単にインターネットに接続する方法はNetworkManagerを起動することです．\
@@ -24,7 +24,7 @@ $systemctl start NetworkManager
 もしも起動しないよって方がいれば，以下のコマンドを試してください． 
 
 ```
-$ sudo /etc/init.d/network-manager start \
+$ sudo /etc/init.d/network-manager start 
 ```
 
 
@@ -36,7 +36,7 @@ $ wpa_passphrase SSID PASSWD > wpa_xxx.conf
 ```
 
 これでSSIDとパスワードがセットのconfファイルが生成されます．\
-wpa_supplicantが他に動いていてはいけないので，wpa_supplicantのプロセスをkillします．\
+wpa_supplicantが他に動いていてはいけないので，wpa_supplicantのプロセスをkillします．
 
 ```
 $ sudo killall wpa_supplicant
@@ -44,7 +44,7 @@ $ sudo killall wpa_supplicant
 
 killやpkillなど，たくさんkill系のコマンドありますが，killallはすべてkillしてくれます．\
 そうすると次はifconfigでインターフェース名を確認します．\
-もしかするとPATHが通っておらず，ifconfigが見つからない方は以下の作業を行う．\
+もしかするとPATHが通っておらず，ifconfigが見つからない方は以下の作業を行う．
 
 ```
 $vi ~/.bashrc
@@ -55,7 +55,7 @@ export PATH=$PATH:/sbin
 これを書くことで，ifconfigコマンドのを始めとした各コマンドへのPATHが通ります．\
 ifconfig が使えるようになったら，``ifconfig -a``でインターフェース名を確認し，立ち上げてください．\
 今回は無線インターフェースの名前をwlan0とします．\
-立ち上げたら，後は接続するだけです.\
+立ち上げたら，後は接続するだけです.
 
 ```
 $ wpa_supplicant -iwlan0 -cwpa_xxx.conf &
@@ -78,11 +78,11 @@ $ sudo dhclient wlan0
 ```
 
 これでwlan0にDHCPサーバから借り受けたIPアドレスが割り振られます．\
-おそらくこれで外の世界につながっていることでしょう．\
+おそらくこれで外の世界につながっていることでしょう．
 
 ## 自分で１から設定する方法(有線)
 有線の場合は無線より簡単です．\
-有線のインターフェース名(今回はeth0とする)をifconfigで確認し，立ち上げます.\
+有線のインターフェース名(今回はeth0とする)をifconfigで確認し，立ち上げます.
 
 ```
 $ sudo dhclient -r
