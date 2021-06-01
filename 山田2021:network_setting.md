@@ -10,7 +10,7 @@ fm系PCは内蔵無線LAN認識されるので問題ありません．\
 １番簡単にインターネットに接続する方法はNetworkManagerを起動することです．\
 WindowsやMACのように，画面端のネットワークアイコンをクリックし，パスワードを入力することで，自動的に接続してくれます．\
 
-<code>
+```
 $systemctl status NetworkManager \
 これでNetworkManagerの状態を確認しましょう． \
 $systemctl start NetworkManager \
@@ -18,7 +18,7 @@ $systemctl start NetworkManager \
 \
 もしも起動しないよって方がいれば，以下のコマンドを試してください． \
 $ sudo /etc/init.d/network-manager start \ 
-</code>
+```
 
 その情報をもとにconfファイルを生成します．\
 <code>
