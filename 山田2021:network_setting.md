@@ -12,11 +12,18 @@ WindowsやMACのように，画面端のネットワークアイコンをクリ�
 
 ```
 $systemctl status NetworkManager \
-これでNetworkManagerの状態を確認しましょう． \
-$systemctl start NetworkManager \
+```
+
+これでNetworkManagerの状態を確認しましょう． 
+
+```
+$systemctl start NetworkManager 
+```
+
 これで起動するはずです．\
-\
-もしも起動しないよって方がいれば，以下のコマンドを試してください． \
+もしも起動しないよって方がいれば，以下のコマンドを試してください． 
+
+```
 $ sudo /etc/init.d/network-manager start \ 
 ```
 
