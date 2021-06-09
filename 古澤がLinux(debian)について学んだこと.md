@@ -18,3 +18,6 @@
 ```
 の下に`username ALL=NOPASSWD: ALL`と加える  
 これでsudoのときにパスワードが必要なくなる  
+
+.shのようなファイルを./で実行する方法  
+`chmod +x file.sh`を実行  
