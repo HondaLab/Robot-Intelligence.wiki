@@ -1,5 +1,3 @@
-[gitのコマンドについて](gitのコマンドについて)
-
 ・git configについて
 gitconfigの設定は3段階存在する。`--system`システム全体　`--global`ユーザー全体　`--local`対象リポジトリ  
 
