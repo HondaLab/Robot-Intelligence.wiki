@@ -15,4 +15,4 @@ sudoのパスワード入力を省略する方法
 %sudo   ALL=(ALL:ALL) ALL
 ```
 の下に`username ALL=NOPASSWD: ALL`と加える  
-これでsudoのときにパスワードが必要なくなります
+これでsudoのときにパスワードが必要なくなる  
