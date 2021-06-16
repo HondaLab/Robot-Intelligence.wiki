@@ -14,4 +14,4 @@ EV3のCPUはラズパイなどと比べても，それほど高性能ではな�
 
 このwiki内の説明では，EV3ロボットに接続するPCの方もDebianを使うことを前提とします．
 しかし，PCの側のOSがDebianである必要は必ずしもなく，EV3にログイン(ssh)できれば，WindowsやMacでも同様のことは可能です．
-またJupyter NOtebookというPython開発環境はブラウザ上で動作しますので，PC側のOSを選びません．
+またJupyter NotebookというPython開発環境はブラウザ上で動作しますので，PC側のOSを選びません．
