@@ -21,7 +21,7 @@ ev3devには python-ev3devというパッケージが含まれており、これ
 プログラミング言語Pythonの文法については，[[Pythonの基礎]]を参考にしてください．
 
 ## Jupyter Notebook
-(https://ja.wikipedia.org/wiki/Secure_Shell)[ssh]でLEGOロボットに直接ログインしてPythonプログラムを実行する方法もありますが，Jupyter Notebookを使うと
+[ssh](https://ja.wikipedia.org/wiki/Secure_Shell)でLEGOロボットに直接ログインしてPythonプログラムを実行する方法もありますが，Jupyter Notebookを使うと
 ブラウザから簡単にプログラミングできます．ただし直接ログインする方法よりも動作が緩慢になります．
 
 ロボットのIPアドレスが10.42.0.3(usb LANを使った場合)のとき，ブラウザから
