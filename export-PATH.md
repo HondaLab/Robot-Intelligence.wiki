@@ -1,2 +1,2 @@
-vi ~/.bashrc
+vi ~/.bashrc\
 export PATH=$PATH:/sbin
