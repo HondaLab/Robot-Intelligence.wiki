@@ -47,6 +47,6 @@ sudo echo "nameserver 157.19.221.51" > /etc/resolv.conf
 sleep 1
 sudo ifconfig $WINT mtu 1454
 sleep 1
-sudo route add default gw maple5 #vi /etc/hostsの中で作った
+sudo route add default gw maple5 　　　#vi /etc/hostsの中で作った(172.16.7.5)
 sleep 1
 ```
