@@ -13,6 +13,6 @@ Leds.RED, Leds.GREEN, Leds.YELLOW, Leds.AMBER
 ```
 があります．
 
-[LEGO LED 5sec](http://img.youtube.com/vi/A_Y4-gGN-A0/mqdefault.jpg)
+[![LEGO LED 5sec](http://img.youtube.com/vi/A_Y4-gGN-A0/mqdefault.jpg)](https://youtu.be/A_Y4-gGN-A0)
 
 [[PythonでLEGOロボットをうごかす]]にもどる
