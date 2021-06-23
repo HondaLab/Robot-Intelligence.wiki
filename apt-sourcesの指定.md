@@ -16,4 +16,7 @@ deb http://ftp.nara.wide.ad.jp/debian buster main contrib non-free
 buster はDebian10を意味する．
 Debian11の場合は，ここをbullseyeにする．
 
-
+## Debian JP パッケージダウンロードのミラーサイト
+上記の nara.wide.ad.jp 以外にも多くのDebianミラーサイトが存在します．
+自分にとって通信速度の速いサイトを選ぶと良いでしょう．
+[https://www.debian.or.jp/using/mirror.html](https://www.debian.or.jp/using/mirror.html)
