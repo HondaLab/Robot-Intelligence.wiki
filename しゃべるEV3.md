@@ -17,7 +17,7 @@ sp.speak('Kyunen chyuu wa. taiiheen. oseewani nari mashita').wait()
 sp.speak('Kotoshi Mo. Yoroshiku. Oneegai. Itashi Masu').wait()
 ```
 
-[実行動画](https://youtu.be/Sowh-eHuF7Y)
+[![しゃべるLEGOロボット](http://img.youtube.com/vi/Sowh-eHuF7Y/mqdefault.jpg)](https://youtu.be/Sowh-eHuF7Y)
 
 .wait()をつけないと，喋りおわる前に次の処理に移ってしまいます．
 これをつけると，喋り終わるまで待ってから，次の処理に移るので，エラーなどが起こりません．
