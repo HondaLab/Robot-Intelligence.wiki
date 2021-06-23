@@ -1,6 +1,6 @@
-ipとiwコマンドをつかってネットワークの設定をする．
 
-Debian10, Debian11では，インストール初期にifconfig, iwconfig こまんどがインストールされていない．
+Debian10, Debian11では，インストール初期にifconfig, iwconfig コマンドがインストールされていない．
+ipとiwコマンドをつかってネットワークの設定をする．
 
 iwconfigコマンドの代わりに
 ```
