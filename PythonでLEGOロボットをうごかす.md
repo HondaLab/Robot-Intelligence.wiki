@@ -5,8 +5,8 @@ LEGO(EV3)には，様々なセンサーやモーターを簡単に接続でき�
 Pythonによって実際に，センサー値を読み出したり，モーターをうごかしたりできるので，
 目に見えるプログラミング入門の練習台としても適しています．
 
-[![しゃべるLEGOロボット](http://img.youtube.com/vi/Sowh-eHuF7Y/mqdefault.jpg)](https://youtu.be/Sowh-eHuF7Y)
-しゃべるLEGOロボット動画
+[![しゃべるLEGOロボット](http://img.youtube.com/vi/Sowh-eHuF7Y/mqdefault.jpg)しゃべるLEGOロボット動画](https://youtu.be/Sowh-eHuF7Y)
+
 
 すこし具体的にはOS:ev3devには python-ev3devというパッケージが含まれており、これを使って
 モーターやセンサーを簡単に利用できます．
