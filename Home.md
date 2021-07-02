@@ -37,7 +37,8 @@ Welcome to the making Robot Intelligence wiki!
 [![しゃべるEV3](https://img.youtube.com/vi/Sowh-eHuF7Y/0.jpg)](https://youtu.be/Sowh-eHuF7Y)
 
 
-ここはしばらくは工事中で、体系だてて、すべてがそろっているわけではありませんので、悪しからず。
+このwiki内は体系的にすべてがそろっているわけではありません．
+なにかの参考になれば幸いです．
 
 ## 参考
   * 「ロボットインテリジェンス」浅田 稔，國吉康夫（岩波講座 ロボット学4 (2006)) 
