@@ -801,7 +801,6 @@ class My_MTB(): # クラスの定義
 Specialized=My_MTB(29,"red") # インスタンスを生成
 print(Specialized.色)
 print(Specialized.サイズ)
-
 ```
 
 ### 継承とコンストラクタ
