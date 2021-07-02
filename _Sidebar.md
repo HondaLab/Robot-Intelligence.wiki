@@ -16,6 +16,7 @@
 
 
 > [[Python note]]
+* [[プログラミングの基本的な考え方]]
 * [[Pythonの基礎]]
 * [[ノンブロッキングsocket通信|Pythonでsocket通信する]]
 * [[PythonでLEGOロボットをうごかす]]
