@@ -791,15 +791,17 @@ self.が頭についている変数をインスタンス変数と言います．
 読み出すことができます．
 
 ```
-def My_MTB(): # クラスの定義
-    __init__(self,サイズ，色): # クラスのコンストラクタ
+class My_MTB(): # クラスの定義
+    def __init__(self,サイズ,色): # クラスのコンストラクタ
         self.サイズ=サイズ
         self.色=色
     def ShowColor(self):
         print(self.色) # メソッド内でインスタンス変数を参照する．
 
-Specilized=My_MTB(29,red) # インスタンスを生成
+Specialized=My_MTB(29,"red") # インスタンスを生成
 print(Specialized.色)
+print(Specialized.サイズ)
+
 ```
 
 ### 継承とコンストラクタ
