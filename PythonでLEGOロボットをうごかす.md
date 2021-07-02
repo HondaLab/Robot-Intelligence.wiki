@@ -7,7 +7,7 @@ Pythonによって実際に，センサー値を読み出したり，モータ�
 
 プログラミング言語Pythonの文法については，[[Pythonの基礎]]も参考にしてください．
 
-[![しゃべるLEGOロボット](http://img.youtube.com/vi/Sowh-eHuF7Y/mqdefault.jpg)しゃべるLEGOロボット動画](https://youtu.be/Sowh-eHuF7Y)
+[![しゃべるLEGOロボット](http://img.youtube.com/vi/Sowh-eHuF7Y/mqdefault.jpg?400)しゃべるLEGOロボット動画](https://youtu.be/Sowh-eHuF7Y)
 
 
 すこし具体的にはOS:ev3devには python-ev3devというパッケージが含まれており、これを使って
