@@ -33,4 +33,5 @@ E: http://ftp.nara.wide.ad.jp/debian/pool/main/p/python3-defaults/libpython3-dev
 ![104_2_XY](https://user-images.githubusercontent.com/82633308/117752863-7da59c80-b252-11eb-9b3a-34416cc8878c.png)
 ![104_3_XY](https://user-images.githubusercontent.com/82633308/117752864-7e3e3300-b252-11eb-91b7-3cfde5e060f3.png)　　
 
-
+7/6
+https://muroranit-my.sharepoint.com/:f:/g/personal/18024071_mmm_muroran-it_ac_jp/Ekv55TLRF-NOp46-BYn8J3wBhG_WBfvP6lnQBws4TKUN4w?e=XphrCA
