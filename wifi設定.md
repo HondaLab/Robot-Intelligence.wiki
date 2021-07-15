@@ -9,7 +9,7 @@ USBネットワークでログインしている場合は，コマンドを実�
 
 ### IPアドレスなど設定する
 ```
-ifconfig インターフェイス名 172.16.1.xxx
+ifconfig インターフェイス名 172.16.10.xxx
 ifconfig インターフェイス名 netmask 255.255.255.0
 ```
 
@@ -22,7 +22,7 @@ wpa_passphrase ESSID KEY >> wpa_supplicant.conf
 ### wpa_supplicantの実行
 ```
 pkill wpa_supplicant
-wpa_supplicant -iインターフェイス名 -c/etc/wpa_supplicant/wpa_supplicant.conf &
+wpa_supplicant -B -iインターフェイス名 -c/etc/wpa_supplicant/wpa_supplicant.conf
 ```
 pkill はすでに実行されているwpa_supplicantがある場合，必要である．
 
