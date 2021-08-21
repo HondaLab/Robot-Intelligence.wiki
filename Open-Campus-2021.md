@@ -13,3 +13,5 @@ NN走行の入力情報として，カメラ画像を用いる．
 
 １台は人間がゲームコントローラーを使ってラジコン操縦する．
 これは人間の知能をつかって走行していることになる．
+
+[動画](https://muroranit-my.sharepoint.com/:f:/g/personal/10999553_mmm_muroran-it_ac_jp/EpuZWLMxcydEhQT585n64jQB8JSOrV9K_Ys03D4ZRkdy5A?e=EBGjEC)
