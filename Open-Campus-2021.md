@@ -15,6 +15,7 @@ NN走行の入力情報として，カメラ画像を用いる．
 これは人間の知能をつかって走行していることになる．
 
 ![](https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/210821_OpenCampus/Screenshot%20at%202021-08-22%2014-05-46.png)
+![](https://github.com/HondaLab/Robot-Intelligence/blob/master/Pics/210821_OpenCampus/Screenshot%20at%202021-08-22%2014-10-25.png)
 
 
 [動画](https://muroranit-my.sharepoint.com/:f:/g/personal/10999553_mmm_muroran-it_ac_jp/EpuZWLMxcydEhQT585n64jQB8JSOrV9K_Ys03D4ZRkdy5A?e=EBGjEC)
