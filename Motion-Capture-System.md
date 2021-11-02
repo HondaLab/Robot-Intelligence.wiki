@@ -100,7 +100,8 @@ MCシステムは，各マーカーの位置を読み取ることができるの
 ###  A) Load Last ボタン 
 記録したデータがPostprocessに読み込まれる．
 
-###  B) Maker set 横の Newタブ 
+###  B) Maker sets 横の New
+左上の方にあるMerker Setsの右側にNewボタンがあるので、クリックする。
 
 ###  C) Name 入力 
 
