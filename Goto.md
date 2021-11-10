@@ -1,4 +1,4 @@
-
+[活動記録　後藤](https://github.com/HondaLab/Robot-Intelligence/wiki/%E6%B4%BB%E5%8B%95%E8%A8%98%E9%8C%B2%E3%80%80%E5%BE%8C%E8%97%A4)
 
 4月20日（火）走行ロボットを走らせ、モーターの出力とそれにより進んだ距離をグラフにまとめた。
 ![ex1](https://user-images.githubusercontent.com/82633308/115696965-19ec2a00-a39e-11eb-88a4-a7470b41fcba.png)
