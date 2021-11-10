@@ -1,3 +1,5 @@
+[活動記録2021](https://github.com/HondaLab/Robot-Intelligence/wiki/_new)
+
 4月20日（火）走行ロボットを走らせ、モーターの出力とそれにより進んだ距離をグラフにまとめた。
 ![ex1](https://user-images.githubusercontent.com/82633308/115696965-19ec2a00-a39e-11eb-88a4-a7470b41fcba.png)
 
