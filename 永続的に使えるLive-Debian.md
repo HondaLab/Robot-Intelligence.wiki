@@ -15,6 +15,7 @@ CD-RやDVD-Rのような読み取り専用のメディアを使うことを前�
 ので不便です．
 新しいファイルを作って保存しても，電源を切ると消えてしまうということです．
 
+## UNetbootin
 UNetbootinという書き込みツールをつかって，UbuntuをUSBメモリにかきこむと，
 永続的に使える領域を確保できるとのことで，試してみました．
 残念ながらUNetbootinだけでは永続的なLive Linuxは作成に失敗しましたが，様々なOSをネットから
@@ -27,41 +28,44 @@ persistenceという名前のパーティションをOSを入れるパーティ�
 ## FAT32とext4のパーティションをつくる
 
 UNetbootinはFAT32のパーティションにlive-debianを書き込もうとします．
-UNetbootinを使う前にfdisk, mkfs.vfat, mkfs.ext4 を使って
-
-<code>
+UNetbootinを使う前にfdiskで
+```
 /dev/sdx1 : FAT32
-
 /dev/sdx2 : ext4
-</code>
+```
+というパーティションを準備しておきます．
 
-というパーティションを準備しておく．
+mkfs.vfat, mkfs.ext4 を使って
+```
+# mkfs.vfat -v -F 32 /dev/sdx1
+# mkfs.ext4 /dev/sdx2 -L persistence
+```
+を実行します．
+ここでは，persistenceパーテションを/dev/sdxとしましたが，各自の環境状態にあわせて
+/dev/sdbなどと置き換えて読んでください．
 
-<code>
-mkfs.vfat -v -F 32 /dev/sdx1
-mkfs.ext4 /dev/sdx2 -L persistence
-</code>
-
-/dev/sdx2をマウントしてpersistence.confふぁいるに "/ union"と書き込む．
-
-<code>
+/dev/sdx2をマウントしてpersistence.confファイルに "/ union"と書き込みます．
+```
 mount /dev/sdx2 /mnt 
 echo "/ union" > /mnt/persistence.conf 
-</code>
+```
 
-grubの時点でeを押して編集モードに入る。
-jaの箇所にpersistenceを加える。
+## 起動オプションにpersistenceを加える
 
-grubの編集を起動毎回おこなうのは面倒なので、
+起動OSを選択するGRUBの時点でeを押して編集モードに入ります．
+起動オプションにpersistenceを加えます．
+```
+linux  /live/vmlinuz-5.10.0-9-amd64 boot=live components quiet persistence splash "${loopback}"
+```
+
+このように起動オプションの編集を毎回おこなうのは面倒なので、
 /run/live/persistence/sdx1/boot/grub/grub.cfg 
-内にある1番上にあるmenuentryで
-
-<code>
+内の1番上にあるmenuentryを
+```
 linux  /live/vmlinuz-5.10.0-9-amd64 boot=live components locales=ja_JP.UTF-8 quiet persistence splash "${loopback}"
-</code>
-
-とする。
-persistenceと同時に日本語環境をデフォルトにできる。
+```
+と書き換えておけば，
+persistenceと同時に日本語環境をデフォルト起動できます．
 
 ## 参考
   - Live Debian Nonfree: https://cdimage.debian.org/cdimage/unofficial/non-free/cd-including-firmware/11.1.0-live+nonfree/amd64/iso-hybrid/
