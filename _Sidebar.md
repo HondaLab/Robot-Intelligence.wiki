@@ -13,6 +13,7 @@
   * [[apt sourcesの指定]]
   * [[viで翔ぶが如く編集する]]
   * [[githubのつかいかた]]
+  * [[永続的に使えるLive Debian]]
 
 
 > [[Python note]]
