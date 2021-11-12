@@ -1,8 +1,4 @@
-====== 書き込み可能な Live DebianをUSBメモリにつくる 
-
-  - Live Debian Nonfree: https://cdimage.debian.org/cdimage/unofficial/non-free/cd-including-firmware/11.1.0-live+nonfree/amd64/iso-hybrid/
-  - UNetbootin: https://unetbootin.github.io/
-  - 設定: https://server-setting.info/debian/deabin-live-usb.html
+# 書き込み可能な Live DebianをUSBメモリにつくる 
 
 Live DebianのisoファイルをddでUSBメモリに焼き付けると，boot可能なUSBメモリになる．
 しかし，設定を変更したり追加ファイルを作ったりしても記憶してくれない．つまり
@@ -11,7 +7,7 @@ Live DebianのisoファイルをddでUSBメモリに焼き付けると，boot可
 UNetbootinという書き込みツールをつかって，Live DebianのisoファイルをUSBメモリにかきこむと．
 注意点は，FAT32でUSBメモリをフォーマットしておく必要がある．
 
-===== Make Debian persistence =====
+## Make Debian persistence 
 live-debian をpersistence（永続性）にするためのメモ
 (2021 11/9)
 
@@ -50,3 +46,8 @@ linux  /live/vmlinuz-5.10.0-9-amd64 boot=live components locales=ja_JP.UTF-8 qui
 
 とする。
 persistenceと同時に日本語環境をデフォルトにできる。
+
+## 参考
+  - Live Debian Nonfree: https://cdimage.debian.org/cdimage/unofficial/non-free/cd-including-firmware/11.1.0-live+nonfree/amd64/iso-hybrid/
+  - UNetbootin: https://unetbootin.github.io/
+  - 設定: https://server-setting.info/debian/deabin-live-usb.html
