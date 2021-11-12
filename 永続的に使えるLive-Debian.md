@@ -1,4 +1,4 @@
-====== 書き込み可能な Live DebianをUSBメモリにつくる ======
+====== 書き込み可能な Live DebianをUSBメモリにつくる 
 
   - Live Debian Nonfree: https://cdimage.debian.org/cdimage/unofficial/non-free/cd-including-firmware/11.1.0-live+nonfree/amd64/iso-hybrid/
   - UNetbootin: https://unetbootin.github.io/
