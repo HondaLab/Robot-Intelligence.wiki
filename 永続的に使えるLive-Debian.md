@@ -1,21 +1,37 @@
 # 書き込み可能な Live DebianをUSBメモリにつくる 
 
-Live DebianのisoファイルをddでUSBメモリに焼き付けると，boot可能なUSBメモリになる．
-しかし，設定を変更したり追加ファイルを作ったりしても記憶してくれない．つまり
-再起動するとそれらの変更はきえてしまう．
+Live Debianの[isoファイル](https://cdimage.debian.org/cdimage/unofficial/non-free/cd-including-firmware/11.1.0-live+nonfree/amd64/iso-hybrid/)
+をddでUSBメモリに焼き付けると，boot可能なUSBメモリがつくれます．
+ためしに使ってみたり，同じOS環境をいくつも複製したりするには便利です．
 
-UNetbootinという書き込みツールをつかって，Live DebianのisoファイルをUSBメモリにかきこむと．
-注意点は，FAT32でUSBメモリをフォーマットしておく必要がある．
+しかし，設定を変更したり追加ファイルを作ったりしても記憶してくれません．
+つまり再起動するとそれらの変更は消えてしまいます．
+基本的にDebianを含めて，Live Linuxには，このように永続性(persistence)がない
+仕様のようです．
+CD-RやDVD-Rのような読み取り専用のメディアを使うことを前提にしているので，
+永続性のない仕様になっているのかもしれません．
 
-## Make Debian persistence 
-live-debian をpersistence（永続性）にするためのメモ
-(2021 11/9)
+これでは本格的に使おうとしたときに，起動のごとに毎回同じ設定をやり直さなければならない
+ので不便です．
+新しいファイルを作って保存しても，電源を切ると消えてしまうということです．
 
-UNetbootinはFAT32のパーティションにlive-debianを書き込もうとする．
+UNetbootinという書き込みツールをつかって，UbuntuをUSBメモリにかきこむと，
+永続的に使える領域を確保できるとのことで，試してみました．
+残念ながらUNetbootinだけでは永続的なLive Linuxは作成に失敗しましたが，様々なOSをネットから
+ダウンロードして自動インストールしてくれるので，なかなか便利です．
+ローカルにダウンロードしてあるisoファイルからもインストールできます．
+
+persistenceという名前のパーティションをOSを入れるパーティションとは別にUSBメモリの中に
+作っておけば，永続的なLive Debianをつくることができたので，その方法を下記に示します．
+
+## FAT32とext4のパーティションをつくる
+
+UNetbootinはFAT32のパーティションにlive-debianを書き込もうとします．
 UNetbootinを使う前にfdisk, mkfs.vfat, mkfs.ext4 を使って
 
 <code>
 /dev/sdx1 : FAT32
+
 /dev/sdx2 : ext4
 </code>
 
