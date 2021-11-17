@@ -2,7 +2,7 @@
 ##
 ## 11月17日
 * picam.pyのcpxの値を用いてssr109anezaki5.pyを動かそうとした。cpxの出力はできるが、　TypeError: unorderable types: int() <= NoneType()　というエラーが出た。  型を合わせて解決しようとしている。
-* picam2.pyの107行目を　cpx=int(px+(width/2))　としてみたが、　（ssr109anezaki5の132行目） unorderable types:int() <= NoneType()　というエラーが出た。
+* picam2.pyの107行目を　cpx=int(px+(width/2))　としてみたが、　（ssr109anezaki5.pyの132行目） unorderable types:int() <= NoneType()　というエラーが出た。
 ##
 ## 11月16日
 * picam.pyのradの値を、対象の色の位置（ｘ座標）として使おうと考えた。  実際にssr109のプログラム内で用いたが、調節が必要。
