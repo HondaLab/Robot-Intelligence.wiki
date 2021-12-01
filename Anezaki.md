@@ -1,8 +1,8 @@
 ### 研究テーマ：カメラによる走行ロボットの認識を利用したtofセンサーを用いた距離測定（20211007）
 ##
 ## 12月1日
-* ssrr109anezaki17.pyは正面に対象があるときに迷うが、首を振る範囲は広め。
-* ssrr109anezaki18.pyは正面に対象があるときに迷うことは少ないが、首を振る範囲は狭い。
+* ssrr109anezaki17.pyは正面に対象があるときに迷うが、首を振る範囲は広め。https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EUx2VF0CaAFGtcBBXBbNmfIB4SdIQiUJEkPO5ns-SKFCYQ?e=mX5VeD
+* ssrr109anezaki18.pyは正面に対象があるときに迷うことは少ないが、首を振る範囲は狭い。https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EfPSJkwa-HVAp6U7z7RlgDQBEbqzUWoP9R-tPwGJTtjQRA?e=7ApvNF
 ##
 ## 11月24日
 * 中心を捉えるがすぐに首を振ってしまう問題を解決しようとした。
