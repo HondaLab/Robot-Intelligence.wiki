@@ -1,7 +1,12 @@
 ### 研究テーマ：カメラによる走行ロボットの認識を利用したtofセンサーを用いた距離測定（20211007）
 ##
+## 12月15日
+* フローチャート
+![flowchart1](https://user-images.githubusercontent.com/83003766/146252627-593045f4-19f3-48ec-8ee7-8a4bc7e0e926.JPG)
+![flowchart2](https://user-images.githubusercontent.com/83003766/146252742-9e367555-29ad-45ea-8f8d-3cab1e55c259.JPG)
+##
 ## 12月7日
-* プログラムを調節した。実際にssr121で実験したい。
+* プログラムを調節した。
 ##
 ## 12月1日
 * ssrr109anezaki17.pyは正面に対象があるときに迷うが、首を振る範囲は広め。https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EUx2VF0CaAFGtcBBXBbNmfIB4SdIQiUJEkPO5ns-SKFCYQ?e=mX5VeD
