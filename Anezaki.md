@@ -3,6 +3,7 @@
 ## 12月15日
 * フローチャート
 ![flowchart1](https://user-images.githubusercontent.com/83003766/146252627-593045f4-19f3-48ec-8ee7-8a4bc7e0e926.JPG)
+あ
 ![flowchart3](https://user-images.githubusercontent.com/83003766/146273005-104f8f5a-4db5-471d-bb18-0a23f5aa56d4.JPG)
 ##
 ## 12月7日
