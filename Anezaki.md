@@ -1,4 +1,4 @@
-# 研究テーマ：カメラによる走行ロボットの認識を利用したtofセンサーを用いた距離測定（20211007）
+# 研究テーマ：カメラによる走行ロボットの認識を利用したtofセンサーを用いた距離測定（2021/10/7）
 ##
 ## 12月22日 (使用したプログラム:ssr109anezaki21.py)
 * 可動域が45度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EZznZhjk-DlOuT2P_iB6_koBuwn8NhEiqxWRBHnfABkFWQ?e=FZC0Pv
