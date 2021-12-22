@@ -1,13 +1,17 @@
 # 研究テーマ：カメラによる走行ロボットの認識を利用したtofセンサーを用いた距離測定（2021/10/7）
 ##
 ## 12月22日 (使用したプログラム:ssr109anezaki21.py)
-* 可動域が45度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EZznZhjk-DlOuT2P_iB6_koBuwn8NhEiqxWRBHnfABkFWQ?e=FZC0Pv
-* 可動域が60度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EUZcF0iveDJKtnNcmvDCrnIBkdvaN4En44j8EKf5WXe3aA?e=HnrnGA
-* 可動域が75度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EbWO8craRe5ImmI-1uQsgBgBGKiKE6l05jJV_KDfsdnR1g?e=qpdRGF
-* 可動域が80度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EYVGFIxy7qREm7G41l80h20BEi-LzsHz6hBstF2Wt3Dekw?e=WMolq4  
-  
-* カメラからの映像
-  
+* 動画  
+可動域が45度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EZznZhjk-DlOuT2P_iB6_koBuwn8NhEiqxWRBHnfABkFWQ?e=FZC0Pv  
+可動域が60度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EUZcF0iveDJKtnNcmvDCrnIBkdvaN4En44j8EKf5WXe3aA?e=HnrnGA  
+可動域が75度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EbWO8craRe5ImmI-1uQsgBgBGKiKE6l05jJV_KDfsdnR1g?e=qpdRGF  
+可動域が80度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EYVGFIxy7qREm7G41l80h20BEi-LzsHz6hBstF2Wt3Dekw?e=WMolq4  
+--  
+* カメラからの映像  
+ 可動域が45度の時。https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EVcbEiqNFTtLhos52RFSL88B3-6mqoSsp3wpFN4la1NvSA?e=sX9nA2  
+ 可動域が60度の時。https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/Ebpe1S1XEa9EiAOiTuWNtagBlaTNbDmLb0xwyxk0_i47qw?e=ZGBzvW  
+ 可動域が75度の時。https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EVw4Yx7IbKBNnCEGAxvKYokBLrkgMdfadbutsMhAz7K0iw?e=JrZOAL  
+--  
 * 式を入れたフローチャート2
 ![flowchart3](https://user-images.githubusercontent.com/83003766/147103804-1b464846-16dc-4579-b99e-200fe41bf6b2.JPG)
 ##
