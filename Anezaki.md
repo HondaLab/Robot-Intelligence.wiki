@@ -13,6 +13,8 @@
  可動域が75度の時。https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EVw4Yx7IbKBNnCEGAxvKYokBLrkgMdfadbutsMhAz7K0iw?e=JrZOAL  
 --  
 * 式を入れたフローチャート2
+
+cpxは選択枠のx軸の中心座標の値。center_xは映像の中心のx座標。maxpixは映像のx軸の右端（最大）の値。
 ![flowchart3](https://user-images.githubusercontent.com/83003766/147103804-1b464846-16dc-4579-b99e-200fe41bf6b2.JPG)
 ##
 ## 12月15日
