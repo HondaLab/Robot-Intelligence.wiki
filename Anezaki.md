@@ -5,9 +5,9 @@
 * 可動域が60度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EUZcF0iveDJKtnNcmvDCrnIBkdvaN4En44j8EKf5WXe3aA?e=HnrnGA
 * 可動域が75度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EbWO8craRe5ImmI-1uQsgBgBGKiKE6l05jJV_KDfsdnR1g?e=qpdRGF
 * 可動域が80度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EYVGFIxy7qREm7G41l80h20BEi-LzsHz6hBstF2Wt3Dekw?e=WMolq4
-/
+ \
 * カメラからの映像
-\
+
 * 式を入れたフローチャート2
 ![flowchart3](https://user-images.githubusercontent.com/83003766/147103804-1b464846-16dc-4579-b99e-200fe41bf6b2.JPG)
 ##
