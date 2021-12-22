@@ -1,7 +1,9 @@
 ### 研究テーマ：カメラによる走行ロボットの認識を利用したtofセンサーを用いた距離測定（20211007）
 ##
+## 12月22日
+* 
+##
 ## 12月15日
-* 今後は作ったプログラムにおいてのカメラの可動域を調べる。真横の対象に合わせてカメラを動かすことはできない。（モーターを大きく動かそうとすると中心の対象を捉えられなくなるので、小さい値で動かしている。）
 * フローチャート
 ![flowchart1](https://user-images.githubusercontent.com/83003766/146252627-593045f4-19f3-48ec-8ee7-8a4bc7e0e926.JPG)
 
@@ -11,7 +13,7 @@ cpxは選択枠のx軸の中心座標の値。center_xは映像の中心のx座�
 ![flowchart3](https://user-images.githubusercontent.com/83003766/146273005-104f8f5a-4db5-471d-bb18-0a23f5aa56d4.JPG)
 ##
 ## 12月7日
-* プログラムを調節した。
+* プログラムを調節した。今後は作ったプログラムにおいてのカメラの可動域を調べる。真横の対象に合わせてカメラを動かすことはできない。（モーターを大きく動かそうとすると中心の対象を捉えられなくなるので、小さい値で動かしている。）
 ##
 ## 12月1日
 * ssrr109anezaki17.pyは正面に対象があるときに迷うが、首を振る範囲は広め。https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EUx2VF0CaAFGtcBBXBbNmfIB4SdIQiUJEkPO5ns-SKFCYQ?e=mX5VeD
