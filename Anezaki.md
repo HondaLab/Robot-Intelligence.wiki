@@ -2,10 +2,10 @@
 ##
 ## 12月22日 (使用したプログラム:ssr109anezaki21.py)
 * 動画  
-可動域が45度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EZznZhjk-DlOuT2P_iB6_koBuwn8NhEiqxWRBHnfABkFWQ?e=FZC0Pv  
-可動域が60度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EUZcF0iveDJKtnNcmvDCrnIBkdvaN4En44j8EKf5WXe3aA?e=HnrnGA  
-可動域が75度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EbWO8craRe5ImmI-1uQsgBgBGKiKE6l05jJV_KDfsdnR1g?e=qpdRGF  
-可動域が80度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EYVGFIxy7qREm7G41l80h20BEi-LzsHz6hBstF2Wt3Dekw?e=WMolq4  
+可動域が45度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EZznZhjk-DlOuT2P_iB6_koBRdOIdBXFXlQz642Dy77dQg?e=6pJz3m  
+可動域が60度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EUZcF0iveDJKtnNcmvDCrnIBqqu5P-Gwe3vMWpD57RQ6dg?e=rOIJKg  
+可動域が75度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EbWO8craRe5ImmI-1uQsgBgBfoVmHkf5uIcC8ZdxEGzGXA?e=qAToC9  
+可動域が80度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/Eekx7odMFUNLjT3_cSkNW78BHYRfvYFiHInZlf1-lMJFJQ?e=m7gOOe  
 --  
 * カメラからの映像  
  可動域が45度の時。https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EVcbEiqNFTtLhos52RFSL88B3-6mqoSsp3wpFN4la1NvSA?e=sX9nA2  
