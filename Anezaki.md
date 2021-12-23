@@ -7,7 +7,7 @@
 可動域が75度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EbWO8craRe5ImmI-1uQsgBgBfoVmHkf5uIcC8ZdxEGzGXA?e=qAToC9  
 可動域が80度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/Eekx7odMFUNLjT3_cSkNW78BHYRfvYFiHInZlf1-lMJFJQ?e=m7gOOe  
 --  
-* カメラからの映像  
+* カメラからの映像(上記の動画とは別撮り)  
  可動域が45度の時。https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EVcbEiqNFTtLhos52RFSL88B3-6mqoSsp3wpFN4la1NvSA?e=sX9nA2  
  可動域が60度の時。https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/Ebpe1S1XEa9EiAOiTuWNtagBlaTNbDmLb0xwyxk0_i47qw?e=ZGBzvW  
  可動域が75度の時。https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EVw4Yx7IbKBNnCEGAxvKYokBLrkgMdfadbutsMhAz7K0iw?e=JrZOAL  
