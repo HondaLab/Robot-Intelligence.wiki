@@ -2,7 +2,10 @@
 ##
 ## 2021年12月24日 (使用プログラムtracking.py)
 * ssr101でプログラムを使えるようにした。また、カメラ横のtofセンサーの値も出力できるようにした。
-* 動画( ゲイン(可動域)は38に設定 )
+* 動画( ゲイン(可動域)は38に設定 )  
+--  
+* カメラからの映像  
+ https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EUseeNBRnOZDjypHiQmDHl8BwvZLn19kKby3m0ETr1hc4Q?e=OYVfYn
 ##
 ## 2021年12月22日 (使用プログラム:ssr109anezaki21.py)
 * 動画  
