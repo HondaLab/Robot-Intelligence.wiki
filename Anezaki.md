@@ -1,6 +1,10 @@
 # 研究テーマ：カメラによる走行ロボットの認識を利用したtofセンサーを用いた距離測定（2021/10/7）
 ##
-## 12月22日 (使用したプログラム:ssr109anezaki21.py)
+## 12月24日 (使用プログラムtracking.py)
+* ssr101でプログラムを使えるようにした。また、カメラ横のtofセンサーの値も出力できるようにした。
+* 動画( ゲイン(可動域)は38に設定 )
+##
+## 12月22日 (使用プログラム:ssr109anezaki21.py)
 * 動画  
 可動域が45度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EZznZhjk-DlOuT2P_iB6_koBRdOIdBXFXlQz642Dy77dQg?e=6pJz3m  
 可動域が60度の時。 https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EUZcF0iveDJKtnNcmvDCrnIBqqu5P-Gwe3vMWpD57RQ6dg?e=rOIJKg  
