@@ -3,7 +3,7 @@
 ## 2021年12月24日 (使用ロボット:ssr101(大レンズ),使用プログラム:tracking.py)
 * ssr101でプログラムを使えるようにした。また、カメラ横のtofセンサーの値も出力できるようにした。
 * 動画( ゲイン(可動域)は38に設定 )  
- https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EQ_x82LtKmxJtElceIzpeGMBticS3P_nWtjtPJAcR0VYJQ?e=zvT8wS
+ https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EQ_x82LtKmxJtElceIzpeGMBticS3P_nWtjtPJAcR0VYJQ?e=zvT8wS  
 --  
 * カメラからの映像  
  https://muroranit-my.sharepoint.com/:v:/g/personal/18024005_mmm_muroran-it_ac_jp/EUseeNBRnOZDjypHiQmDHl8BwvZLn19kKby3m0ETr1hc4Q?e=OYVfYn
