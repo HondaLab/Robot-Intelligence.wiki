@@ -3,6 +3,8 @@
 * 卒論のpdf:
 
 https://muroranit-my.sharepoint.com/:b:/g/personal/18024005_mmm_muroran-it_ac_jp/EekVkoWxvGRGof-UWbUpTdcBe-kbGcVZ-bifFMUDurUMNw?e=ugMrwB
+
+2022/1/29
 ##
 
 ## 2022年1月29日
