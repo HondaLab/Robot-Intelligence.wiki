@@ -1,6 +1,8 @@
 **（2021/10/7）**
 # 研究テーマ：カメラによる走行ロボットの認識を利用したtofセンサーを用いた距離測定
-* pdf:https://muroranit-my.sharepoint.com/:b:/g/personal/18024005_mmm_muroran-it_ac_jp/EekVkoWxvGRGof-UWbUpTdcBe-kbGcVZ-bifFMUDurUMNw?e=ugMrwB
+* 卒論のpdf:
+
+https://muroranit-my.sharepoint.com/:b:/g/personal/18024005_mmm_muroran-it_ac_jp/EekVkoWxvGRGof-UWbUpTdcBe-kbGcVZ-bifFMUDurUMNw?e=ugMrwB
 ##
 
 ## 2022年1月29日
