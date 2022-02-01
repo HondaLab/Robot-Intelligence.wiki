@@ -7,10 +7,13 @@
 
 https://muroranit-my.sharepoint.com/:b:/g/personal/18024005_mmm_muroran-it_ac_jp/EekVkoWxvGRGof-UWbUpTdcBe-kbGcVZ-bifFMUDurUMNw?e=ugMrwB
 
-更新　2022/1/31
+更新　2022/2/1
 ##
 ----------------------------------
 
+## 2022年2月1日
+16:00-19:00
+* 卒論。
 ## 2022年1月31日
 16:00-24:30
 * 卒論。
