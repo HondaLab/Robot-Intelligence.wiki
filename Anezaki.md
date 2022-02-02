@@ -11,7 +11,7 @@ https://muroranit-my.sharepoint.com/:b:/g/personal/18024005_mmm_muroran-it_ac_jp
 ##
 ----------------------------------
 
-## 2022年2月1日
+## 2022年2月2日
 16:00-18:50
 * 卒論。
 ## 2022年2月1日
