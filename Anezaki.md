@@ -1,14 +1,12 @@
-[研究2021](https://github.com/HondaLab/Robot-Intelligence/wiki/%E7%A0%94%E7%A9%B62021)
 --------------------------------
-**2021/10/7**
-# 研究テーマ：カメラによる走行ロボットの認識を利用したtofセンサーを用いた距離測定
+**2021/10/7** \
+研究テーマ：カメラによる走行ロボットの認識を利用したtofセンサーを用いた距離測定
 ---------------------------------
-* 卒論のpdf:
-
-https://muroranit-my.sharepoint.com/:b:/g/personal/18024005_mmm_muroran-it_ac_jp/EekVkoWxvGRGof-UWbUpTdcBe-kbGcVZ-bifFMUDurUMNw?e=ugMrwB
-##
+---------------------------------
+* 卒論のpdf: [研究2021](https://github.com/HondaLab/Robot-Intelligence/wiki/%E7%A0%94%E7%A9%B62021)
 ----------------------------------
-
+## 2022年2月3日
+16:30-22:00
 ## 2022年2月2日
 16:00-18:50
 * 卒論。
