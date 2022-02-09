@@ -802,6 +802,22 @@ Specialized=My_MTB(29,"red") # インスタンスを生成
 print(Specialized.色)
 print(Specialized.サイズ)
 ```
+インスタンス変数は，各インスタンスごとに独立して別物として使えます．
+
+### クラス変数
+クラス変数は，クラスに共通した変数です．
+つまり生成したインスタンスごとに独立しておらず，共通の値として参照されます．
+```
+class My_MTB():
+    material="Alminium" # クラス変数
+
+    def __init__(self,サイズ,色): 
+        self.サイズ=サイズ
+        self.色=色
+    def ShowColor(self):
+        print(self.色) # メソッド内でインスタンス変数を参照する． 
+```
+
 
 ### 継承とコンストラクタ
 ``` 
