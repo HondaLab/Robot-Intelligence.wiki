@@ -4,6 +4,8 @@
 ---------------------------------
 ---------------------------------
 * 卒論のpdf: [修論・卒論リンク](https://github.com/HondaLab/Robot-Intelligence/wiki/%E7%A0%94%E7%A9%B62021:%E8%AB%96%E6%96%87%E9%96%A2%E4%BF%82) においてある。
+
+* 出席簿: [anezaki_出席簿](https://muroranit-my.sharepoint.com/:x:/g/personal/18024005_mmm_muroran-it_ac_jp/EbN8SWu-QZNMoBdAV0wp-pABKR9-gGgO-aw8LDatO-K9aQ?e=rrN7K6)
 ----------------------------------
 
 ## 2022年2月6日
