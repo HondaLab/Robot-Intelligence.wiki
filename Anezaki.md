@@ -6,6 +6,8 @@
 * 卒論のpdf: [修論・卒論リンク](https://github.com/HondaLab/Robot-Intelligence/wiki/%E7%A0%94%E7%A9%B62021:%E8%AB%96%E6%96%87%E9%96%A2%E4%BF%82) においてある。
 
 * 出席簿(途中まで): [anezaki_出席簿](https://muroranit-my.sharepoint.com/:x:/g/personal/18024005_mmm_muroran-it_ac_jp/EbN8SWu-QZNMoBdAV0wp-pABKR9-gGgO-aw8LDatO-K9aQ?e=rrN7K6)
+
+* 教育プログラム委員会/学部 学習・教育目標: [室工教育プログラム](http://www.cs.muroran-it.ac.jp/index.php?%B6%B5%B0%E9%A5%D7%A5%ED%A5%B0%A5%E9%A5%E0%B0%D1%B0%F7%B2%F1%2F%B3%D8%C9%F4%A1%A1%B3%D8%BD%AC%A1%A6%B6%B5%B0%E9%CC%DC%C9%B8)
 ----------------------------------
 
 ## 2022年2月6日
