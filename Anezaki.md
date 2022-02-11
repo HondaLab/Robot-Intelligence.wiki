@@ -104,7 +104,7 @@ cpxは選択枠のx軸の中心座標の値。center_xは映像の中心のx座�
 ##
 ## 12月15日
 * フローチャート
-![flowchart1](https://user-images.githubusercontent.com/83003766/146252627-593045f4-19f3-48ec-8ee7-8a4bc7e0e926.JPG)
+![flowchart1](file:///home/anezaki/ronbun/template%E5%8D%92%E8%AB%96/chapter3/JPEG/flow1.JPG)
 
 * 式を入れたフローチャート
 
