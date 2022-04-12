@@ -21,3 +21,6 @@
 
 .shのようなファイルを./で実行する方法  
 `chmod +x file.sh`を実行  
+
+ディレクトリ(dir1)の所有者(user1)とグループ(group1)を変更する方法  
+`chown -R user1:group1 dir1`
