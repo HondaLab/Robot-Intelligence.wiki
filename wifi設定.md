@@ -72,6 +72,8 @@ rc.localにはそれ以外の機能も記述する可能性があるので，こ
 この状態にしておけば，EV3の電源をいれただけで，自動的にwpa_supplicantが実行され，wifi接続が
 行われる．
 
+## 参考ページ
+[wifiの設定](https://github.com/HondaLab/Robot-Intelligence/wiki/wifi%E3%81%AE%E8%A8%AD%E5%AE%9A)
 
 
 ## systemdに登録する方法
