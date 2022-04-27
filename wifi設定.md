@@ -20,7 +20,7 @@ ifconfig インターフェイス名 netmask 255.255.255.0
 ### confファイルを作成する．
 ```
 cd /opt
-wpa_passphrase ESSID KEY >> wpa_supplicant.conf
+wpa_passphrase ESSID KEY > wpa_supplicant.conf
 ```
 
 ### wpa_supplicantの実行
@@ -31,6 +31,46 @@ wpa_supplicant -B -iインターフェイス名 -c/opt/wpa_supplicant.conf
 pkill はすでに実行されているwpa_supplicantがある場合，必要である．
 
 ## rc.localで自動的にwifi接続する
+以上の操作をEV3の起動のたびに自動的に行うためには，rc-local serviceを利用する．
+
+たとえば，
+/opt/wpa.shというファイルを下記の内容でつくる．
+```
+#!/usr/bin/sh
+
+intf=wlan0
+addr=172.16.xxx.yyy/24
+
+pkill wpa_supplicant
+sleep 1
+wpa_supplicant -B -i $intf -c /opt/wpa_supplicant.conf
+sleep 1
+ifconfig $intf $addr
+```
+addrの/24の意味はサブネットマスクを24ビットにする，つまり255.255.255.0にするという意味である．
+
+つぎに /etc/rc.local に下記の内容を追加する．
+```
+#!/usr/bin/sh
+
+/opt/wpa.sh
+
+exit 0
+```
+
+さいごに各スクリプトに実行パーミッションを付与して，rc-local serviceを再起動する．
+```
+# chmod u+x /opt/wpa.sh
+# chmod u+x /etc/rc.local
+# systemctl restart rc-local 
+```
+
+rc.localに直接wifi関連のコマンドを並べても可能だが，
+rc.localにはそれ以外の機能も記述する可能性があるので，このように/opt/wpa.shとして別スクリプトにして
+それをrc.localから呼び出す形のほうがスッキリするであろう．
+
+
+
 
 ## systemdに登録
 上記の設定は再起動するたびに必要になる．
