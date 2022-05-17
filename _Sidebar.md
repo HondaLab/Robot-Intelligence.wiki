@@ -40,7 +40,7 @@
 
 > [[CAD-CAMとCNC]]
 
-> [[report]]
+> [[レポート・論文の基本構成]]
 
 > [Motion Capture System](Motion-Capture-System)
 
