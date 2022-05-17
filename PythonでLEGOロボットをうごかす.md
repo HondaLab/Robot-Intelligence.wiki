@@ -70,6 +70,9 @@ mRrunという関数もmLrunという関数と同様に定義できます．
 * [日本語をしゃべるEV3](https://youtu.be/Sowh-eHuF7Y)
 * [喋りかけると時刻を教える](https://youtu.be/5nhZ2Samfmc)
 
+## レポートの書き方
+[レポート・論文の基本構成](レポート・論文の基本構成)
+
 ## 参考
  * [[https://qiita.com/haneuma/items/a301186d832beee639d0]]
  * 公式マニュアル：[[https://media.readthedocs.org/pdf/python-ev3dev/latest/python-ev3dev.pdf]]
