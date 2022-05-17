@@ -40,6 +40,8 @@
 
 > [[CAD-CAMとCNC]]
 
+> [[report]]
+
 > [Motion Capture System](Motion-Capture-System)
 
 ### [[研究2022]]
