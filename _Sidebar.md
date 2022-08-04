@@ -44,6 +44,7 @@
 
 > [Motion Capture System](Motion-Capture-System)
 
+### [[Open Campus 2022]]
 ### [[研究2022]]
 ### [[研究2021]]
 
