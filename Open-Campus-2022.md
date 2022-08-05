@@ -1,5 +1,5 @@
 # 人工知能 vs 人間知能 (走行ロボット)
-[本田研究室のオープンキャンパス資料はこちら](https://muroranit-my.sharepoint.com/:p:/g/personal/19026220_mmm_muroran-it_ac_jp/EeZ2WDnASQ1GomnXPkpM4NcBipd4Ve-WXkWb1ADpTo1SxQ?e=zZOuS5)
+[本田研究室のオープンキャンパス2022の資料はこちら](https://muroranit-my.sharepoint.com/:p:/g/personal/19026220_mmm_muroran-it_ac_jp/EYTQ0vSsReNMsIVl6AD0ZH8BLwTllw6ErCzmzVCY9knkvQ?e=cz3p55)
 ## 勝てるデータをつくる
 Honda Labで研究している自律走行ロボット SSR3 をつかって，人工知能の代表例である
 ニューラルネットワークによるデータ収集・機械学習・自律走行をデモンストレーションします．
