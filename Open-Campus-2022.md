@@ -39,3 +39,5 @@ Honda Labで研究している自律走行ロボット SSR3 をつかって，�
 あれば事足ります．
 
 この点も，生身の人間よりもロボットのほうが有利に思えます．
+
+[![](https://img.youtube.com/vi/KW5JmzOaUTo/0.jpg)](https://www.youtube.com/watch?v=KW5JmzOaUTo)
