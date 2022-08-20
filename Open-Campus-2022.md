@@ -43,3 +43,5 @@ Honda Labで研究している自律走行ロボット SSR3 をつかって，�
 
 ## 当日の様子
 [![](https://img.youtube.com/vi/KW5JmzOaUTo/0.jpg)](https://www.youtube.com/watch?v=KW5JmzOaUTo)
+
+[<img src=https://img.youtube.com/vi/KW5JmzOaUTo/0.jpg>](https://www.youtube.com/watch?v=KW5JmzOaUTo)
