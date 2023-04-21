@@ -77,6 +77,7 @@ mRrunという関数もmLrunという関数と同様に定義できます．
 参考：[レポート・論文の基本構成](レポート・論文の基本構成)
 
 ## 参考
+ * [[https://ev3dev-lang.readthedocs.io/projects/python-ev3dev/en/stable/index.html|python-ev3dev]]
  * [[https://qiita.com/haneuma/items/a301186d832beee639d0]]
  * 公式マニュアル：[[https://media.readthedocs.org/pdf/python-ev3dev/latest/python-ev3dev.pdf]]
  * EV3 Python :[[https://sites.google.com/site/ev3python/learn_ev3_python/]]
